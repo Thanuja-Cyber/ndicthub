@@ -1,0 +1,8 @@
+{
+  "name":"nd-ict-hub", "private":true,
+  "scripts":{
+    "build":"esbuild src/pclab.js --bundle --minify --format=iife --outfile=public/js/pclab.min.js && tailwindcss -c tailwind.config.cjs -o public/css/base.css --minify",
+    "test":"node tests/pascal.test.js && node tests/questions.test.js && python3 -m unittest discover -s tests"
+  },
+  "devDependencies":{"esbuild":"0.28.2","three":"0.160.0","tailwindcss":"3.4.17"}
+}
