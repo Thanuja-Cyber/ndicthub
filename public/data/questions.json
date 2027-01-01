@@ -1,0 +1,2263 @@
+{
+ "revision": 0,
+ "questions": [
+  {
+   "grade": "Both",
+   "source": "teacher",
+   "type": "mcq",
+   "topic": "Database",
+   "question": "වගුවක Primary Key එකක් සතු ප්‍රධාන ලක්ෂණය කුමක්ද?",
+   "options": [
+    "අනන්‍ය වීම සහ හිස් (NULL) නොවීම",
+    "අනුපිටපත් (Duplicate) තිබිය හැකි වීම",
+    "සෑම විටම අකුරු පමණක් වීම",
+    "වෙනත් වගුවකට සම්බන්ධ නොවීම"
+   ],
+   "answer": 0,
+   "explanation": "Primary Key එකක් මගින් සෑම Record එකක්ම අනන්‍යව (Unique) හඳුනා ගන්නා අතර එය NULL විය නොහැක.",
+   "id": "teacher-0"
+  },
+  {
+   "grade": "Both",
+   "source": "teacher",
+   "type": "tf",
+   "topic": "Hardware",
+   "question": "සත්‍ය / අසත්‍ය: SSD (Solid State Drive) එකක චලනය වන යාන්ත්‍රික කොටස් අඩංගු වේ.",
+   "options": [
+    "True (සත්‍යයි)",
+    "False (අසත්‍යයි)"
+   ],
+   "answer": 1,
+   "explanation": "අසත්‍යයි (False). චලනය වන කොටස් ඇත්තේ HDD (Hard Disk Drive) වල පමණි. SSD භාවිතා කරන්නේ Flash Memory chips වේ.",
+   "id": "teacher-1"
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "tf",
+   "topic": "Hardware",
+   "question": "සත්‍ය / අසත්‍ය: RAM යනු විදුලිය විසන්ධි වූ විට දත්ත මැකී යන නශ්‍ය (Volatile) මතකයකි.",
+   "options": [
+    "True (සත්‍යයි)",
+    "False (අසත්‍යයි)"
+   ],
+   "answer": 0,
+   "explanation": "සත්‍යයි (True). RAM යනු Random Access Memory වන අතර එය Volatile මතකයකි.",
+   "id": "tf-0"
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "tf",
+   "topic": "Logic Gates",
+   "question": "සත්‍ය / අසත්‍ය: AND තර්ක ද්වාරයක ප්‍රතිදානය 1 වීමට නම් එහි සියලුම ආදාන (Inputs) 1 විය යුතුය.",
+   "options": [
+    "True (සත්‍යයි)",
+    "False (අසත්‍යයි)"
+   ],
+   "answer": 0,
+   "explanation": "සත්‍යයි (True). A=1 සහ B=1 වූ විට පමණක් AND ද්වාරයේ ප්‍රතිදානය 1 වේ.",
+   "id": "tf-1"
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "tf",
+   "topic": "Networking",
+   "question": "සත්‍ය / අසත්‍ය: HTTP යනු ආරක්ෂිත (Encrypted) වෙබ් සන්නිවේදන ප්‍රොටෝකෝලයයි.",
+   "options": [
+    "True (සත්‍යයි)",
+    "False (අසත්‍යයි)"
+   ],
+   "answer": 1,
+   "explanation": "අසත්‍යයි (False). දත්ත කේතනය (Encrypt) කර ආරක්ෂිතව යවන්නේ HTTPS මගිනි.",
+   "id": "tf-2"
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "tf",
+   "topic": "Number Systems",
+   "question": "සත්‍ය / අසත්‍ය: ෂඩ් දශමය (Hexadecimal) සංඛ්‍යා පද්ධතියේ 10 නිරූපණය කිරීමට A අක්ෂරය භාවිතා කරයි.",
+   "options": [
+    "True (සත්‍යයි)",
+    "False (අසත්‍යයි)"
+   ],
+   "answer": 0,
+   "explanation": "සත්‍යයි (True). Hexadecimal හි A=10, B=11, C=12, D=13, E=14, F=15 වේ.",
+   "id": "tf-3"
+  },
+  {
+   "grade": "Both",
+   "source": "lab",
+   "type": "mcq",
+   "id": "lab-0",
+   "topic": "Hardware",
+   "question": "විදුලිය විසන්ධි වූ විට දත්ත මැකී යන නශ්‍ය (Volatile) මතකය කුමක්ද?",
+   "options": [
+    "ROM",
+    "RAM",
+    "Hard Disk (HDD)",
+    "SSD"
+   ],
+   "answer": 1,
+   "explanation": "RAM යනු තාවකාලික නශ්‍ය (Volatile) මතකයකි.",
+   "en": {
+    "question": "Which volatile memory loses its data when the power is switched off?",
+    "options": [
+     "ROM",
+     "RAM",
+     "Hard Disk (HDD)",
+     "SSD"
+    ],
+    "explanation": "RAM is temporary, volatile memory."
+   }
+  },
+  {
+   "grade": "Both",
+   "source": "lab",
+   "type": "mcq",
+   "id": "lab-1",
+   "topic": "Hardware",
+   "question": "CPU හි අංක ගණිතමය හා තාර්කික සැසඳීම් සිදු කරන කොටස කුමක්ද?",
+   "options": [
+    "Control Unit (CU)",
+    "ALU",
+    "CMOS",
+    "PSU"
+   ],
+   "answer": 1,
+   "explanation": "ALU (Arithmetic Logic Unit) මගින් ගණනය කිරීම් සිදු කරයි.",
+   "en": {
+    "question": "Which part of the CPU performs arithmetic and logical comparisons?",
+    "options": [
+     "Control Unit (CU)",
+     "ALU",
+     "CMOS",
+     "PSU"
+    ],
+    "explanation": "The ALU (Arithmetic Logic Unit) carries out the calculations."
+   }
+  },
+  {
+   "grade": "Both",
+   "source": "lab",
+   "type": "mcq",
+   "id": "lab-2",
+   "topic": "Hardware",
+   "question": "පරිගණකය පණ ගැන්වීමට (Booting) අවශ්‍ය BIOS වැඩසටහන තැන්පත් කර ඇත්තේ කොහේද?",
+   "options": [
+    "RAM තුළ",
+    "ROM චිපය තුළ",
+    "Cooling Fan තුළ",
+    "GPU තුළ"
+   ],
+   "answer": 1,
+   "explanation": "ROM යනු ස්ථිර නශ්‍ය නොවන මතකයක් වන අතර BIOS එහි ගබඩා කර ඇත.",
+   "en": {
+    "question": "Where is the BIOS program needed for booting the computer stored?",
+    "options": [
+     "In RAM",
+     "In the ROM chip",
+     "In the cooling fan",
+     "In the GPU"
+    ],
+    "explanation": "ROM is permanent, non-volatile memory, and the BIOS is stored in it."
+   }
+  },
+  {
+   "grade": "Both",
+   "source": "lab",
+   "type": "mcq",
+   "id": "lab-3",
+   "topic": "Hardware",
+   "question": "බිත්ති පේනුවෙන් ලැබෙන AC විදුලිය DC විදුලිය බවට හරවන උපාංගය කුමක්ද?",
+   "options": [
+    "UPS",
+    "PSU (Power Supply Unit)",
+    "Motherboard",
+    "RJ45"
+   ],
+   "answer": 1,
+   "explanation": "PSU මගින් AC 230V විදුලිය DC 3.3V/5V/12V බවට පරිවර්තනය කරයි.",
+   "en": {
+    "question": "Which device converts the AC power from the wall socket into DC power?",
+    "options": [
+     "UPS",
+     "PSU (Power Supply Unit)",
+     "Motherboard",
+     "RJ45"
+    ],
+    "explanation": "The PSU converts 230V AC into DC 3.3V/5V/12V."
+   }
+  },
+  {
+   "grade": "Both",
+   "source": "lab",
+   "type": "mcq",
+   "id": "lab-4",
+   "topic": "Hardware",
+   "question": "පරිගණකය නිවා දමා ඇති විට පවා දිනය හා වේලාව නිවැරදිව පවත්වා ගැනීමට උපකාරී වන්නේ කුමක්ද?",
+   "options": [
+    "CMOS බැටරිය",
+    "Cache Memory",
+    "HDMI Port",
+    "USB Port"
+   ],
+   "answer": 0,
+   "explanation": "CMOS බැටරිය මගින් පද්ධතියේ ඔරලෝසුවට හා BIOS සැකසුම්වලට බලය සපයයි.",
+   "en": {
+    "question": "What keeps the date and time correct even when the computer is switched off?",
+    "options": [
+     "CMOS battery",
+     "Cache Memory",
+     "HDMI Port",
+     "USB Port"
+    ],
+    "explanation": "The CMOS battery powers the system clock and the BIOS settings."
+   }
+  },
+  {
+   "grade": "Both",
+   "source": "lab",
+   "type": "mcq",
+   "id": "lab-5",
+   "topic": "Hardware",
+   "question": "උසස් තත්ත්වයේ Digital Audio සහ Video සංඥා දෙකම එකවර Monitor වෙත යැවිය හැකි Port එක කුමක්ද?",
+   "options": [
+    "VGA",
+    "PS/2",
+    "HDMI",
+    "RJ45"
+   ],
+   "answer": 2,
+   "explanation": "HDMI කේබලය මගින් Digital රූප සහ ශබ්ද දෙකම එකවර සම්ප්‍රේෂණය කළ හැක.",
+   "en": {
+    "question": "Which port can send high-quality digital audio and video to a monitor at the same time?",
+    "options": [
+     "VGA",
+     "PS/2",
+     "HDMI",
+     "RJ45"
+    ],
+    "explanation": "An HDMI cable carries both digital video and audio together."
+   }
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-15",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 15₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1111₂",
+    "10010₂",
+    "1101₂",
+    "10100₂"
+   ],
+   "answer": 0,
+   "explanation": "15 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1111₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-16",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 16₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "10000₂",
+    "10011₂",
+    "1110₂",
+    "10101₂"
+   ],
+   "answer": 0,
+   "explanation": "16 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 10000₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-17",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 17₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "10001₂",
+    "10100₂",
+    "1111₂",
+    "10110₂"
+   ],
+   "answer": 0,
+   "explanation": "17 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 10001₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-18",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 18₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "10010₂",
+    "10101₂",
+    "10000₂",
+    "10111₂"
+   ],
+   "answer": 0,
+   "explanation": "18 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 10010₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-19",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 19₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "10011₂",
+    "10110₂",
+    "10001₂",
+    "11000₂"
+   ],
+   "answer": 0,
+   "explanation": "19 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 10011₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-20",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 20₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "10100₂",
+    "10111₂",
+    "10010₂",
+    "11001₂"
+   ],
+   "answer": 0,
+   "explanation": "20 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 10100₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-21",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 21₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "10101₂",
+    "11000₂",
+    "10011₂",
+    "11010₂"
+   ],
+   "answer": 0,
+   "explanation": "21 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 10101₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-22",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 22₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "10110₂",
+    "11001₂",
+    "10100₂",
+    "11011₂"
+   ],
+   "answer": 0,
+   "explanation": "22 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 10110₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-23",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 23₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "10111₂",
+    "11010₂",
+    "10101₂",
+    "11100₂"
+   ],
+   "answer": 0,
+   "explanation": "23 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 10111₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-24",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 24₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "11000₂",
+    "11011₂",
+    "10110₂",
+    "11101₂"
+   ],
+   "answer": 0,
+   "explanation": "24 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 11000₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-25",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 25₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "11001₂",
+    "11100₂",
+    "10111₂",
+    "11110₂"
+   ],
+   "answer": 0,
+   "explanation": "25 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 11001₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-26",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 26₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "11010₂",
+    "11101₂",
+    "11000₂",
+    "11111₂"
+   ],
+   "answer": 0,
+   "explanation": "26 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 11010₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-27",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 27₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "11011₂",
+    "11110₂",
+    "11001₂",
+    "100000₂"
+   ],
+   "answer": 0,
+   "explanation": "27 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 11011₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-28",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 28₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "11100₂",
+    "11111₂",
+    "11010₂",
+    "100001₂"
+   ],
+   "answer": 0,
+   "explanation": "28 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 11100₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-29",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 29₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "11101₂",
+    "100000₂",
+    "11011₂",
+    "100010₂"
+   ],
+   "answer": 0,
+   "explanation": "29 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 11101₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-30",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 30₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "11110₂",
+    "100001₂",
+    "11100₂",
+    "100011₂"
+   ],
+   "answer": 0,
+   "explanation": "30 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 11110₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-31",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 31₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "11111₂",
+    "100010₂",
+    "11101₂",
+    "100100₂"
+   ],
+   "answer": 0,
+   "explanation": "31 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 11111₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-32",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 32₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "100000₂",
+    "100011₂",
+    "11110₂",
+    "100101₂"
+   ],
+   "answer": 0,
+   "explanation": "32 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 100000₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-33",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 33₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "100001₂",
+    "100100₂",
+    "11111₂",
+    "100110₂"
+   ],
+   "answer": 0,
+   "explanation": "33 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 100001₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-34",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 34₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "100010₂",
+    "100101₂",
+    "100000₂",
+    "100111₂"
+   ],
+   "answer": 0,
+   "explanation": "34 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 100010₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-35",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 35₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "100011₂",
+    "100110₂",
+    "100001₂",
+    "101000₂"
+   ],
+   "answer": 0,
+   "explanation": "35 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 100011₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-36",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 36₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "100100₂",
+    "100111₂",
+    "100010₂",
+    "101001₂"
+   ],
+   "answer": 0,
+   "explanation": "36 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 100100₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-37",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 37₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "100101₂",
+    "101000₂",
+    "100011₂",
+    "101010₂"
+   ],
+   "answer": 0,
+   "explanation": "37 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 100101₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-38",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 38₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "100110₂",
+    "101001₂",
+    "100100₂",
+    "101011₂"
+   ],
+   "answer": 0,
+   "explanation": "38 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 100110₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-39",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 39₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "100111₂",
+    "101010₂",
+    "100101₂",
+    "101100₂"
+   ],
+   "answer": 0,
+   "explanation": "39 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 100111₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-40",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 40₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "101000₂",
+    "101011₂",
+    "100110₂",
+    "101101₂"
+   ],
+   "answer": 0,
+   "explanation": "40 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 101000₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-41",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 41₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "101001₂",
+    "101100₂",
+    "100111₂",
+    "101110₂"
+   ],
+   "answer": 0,
+   "explanation": "41 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 101001₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-42",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 42₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "101010₂",
+    "101101₂",
+    "101000₂",
+    "101111₂"
+   ],
+   "answer": 0,
+   "explanation": "42 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 101010₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-43",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 43₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "101011₂",
+    "101110₂",
+    "101001₂",
+    "110000₂"
+   ],
+   "answer": 0,
+   "explanation": "43 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 101011₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-44",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 44₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "101100₂",
+    "101111₂",
+    "101010₂",
+    "110001₂"
+   ],
+   "answer": 0,
+   "explanation": "44 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 101100₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-45",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 45₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "101101₂",
+    "110000₂",
+    "101011₂",
+    "110010₂"
+   ],
+   "answer": 0,
+   "explanation": "45 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 101101₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-46",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 46₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "101110₂",
+    "110001₂",
+    "101100₂",
+    "110011₂"
+   ],
+   "answer": 0,
+   "explanation": "46 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 101110₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-47",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 47₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "101111₂",
+    "110010₂",
+    "101101₂",
+    "110100₂"
+   ],
+   "answer": 0,
+   "explanation": "47 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 101111₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-48",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 48₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "110000₂",
+    "110011₂",
+    "101110₂",
+    "110101₂"
+   ],
+   "answer": 0,
+   "explanation": "48 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 110000₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-49",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 49₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "110001₂",
+    "110100₂",
+    "101111₂",
+    "110110₂"
+   ],
+   "answer": 0,
+   "explanation": "49 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 110001₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-50",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 50₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "110010₂",
+    "110101₂",
+    "110000₂",
+    "110111₂"
+   ],
+   "answer": 0,
+   "explanation": "50 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 110010₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-51",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 51₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "110011₂",
+    "110110₂",
+    "110001₂",
+    "111000₂"
+   ],
+   "answer": 0,
+   "explanation": "51 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 110011₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-52",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 52₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "110100₂",
+    "110111₂",
+    "110010₂",
+    "111001₂"
+   ],
+   "answer": 0,
+   "explanation": "52 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 110100₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-53",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 53₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "110101₂",
+    "111000₂",
+    "110011₂",
+    "111010₂"
+   ],
+   "answer": 0,
+   "explanation": "53 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 110101₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-54",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 54₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "110110₂",
+    "111001₂",
+    "110100₂",
+    "111011₂"
+   ],
+   "answer": 0,
+   "explanation": "54 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 110110₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-55",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 55₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "110111₂",
+    "111010₂",
+    "110101₂",
+    "111100₂"
+   ],
+   "answer": 0,
+   "explanation": "55 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 110111₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-56",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 56₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "111000₂",
+    "111011₂",
+    "110110₂",
+    "111101₂"
+   ],
+   "answer": 0,
+   "explanation": "56 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 111000₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-57",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 57₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "111001₂",
+    "111100₂",
+    "110111₂",
+    "111110₂"
+   ],
+   "answer": 0,
+   "explanation": "57 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 111001₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-58",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 58₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "111010₂",
+    "111101₂",
+    "111000₂",
+    "111111₂"
+   ],
+   "answer": 0,
+   "explanation": "58 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 111010₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-59",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 59₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "111011₂",
+    "111110₂",
+    "111001₂",
+    "1000000₂"
+   ],
+   "answer": 0,
+   "explanation": "59 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 111011₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-60",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 60₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "111100₂",
+    "111111₂",
+    "111010₂",
+    "1000001₂"
+   ],
+   "answer": 0,
+   "explanation": "60 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 111100₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-61",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 61₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "111101₂",
+    "1000000₂",
+    "111011₂",
+    "1000010₂"
+   ],
+   "answer": 0,
+   "explanation": "61 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 111101₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-62",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 62₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "111110₂",
+    "1000001₂",
+    "111100₂",
+    "1000011₂"
+   ],
+   "answer": 0,
+   "explanation": "62 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 111110₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-63",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 63₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "111111₂",
+    "1000010₂",
+    "111101₂",
+    "1000100₂"
+   ],
+   "answer": 0,
+   "explanation": "63 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 111111₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-64",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 64₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1000000₂",
+    "1000011₂",
+    "111110₂",
+    "1000101₂"
+   ],
+   "answer": 0,
+   "explanation": "64 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1000000₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-65",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 65₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1000001₂",
+    "1000100₂",
+    "111111₂",
+    "1000110₂"
+   ],
+   "answer": 0,
+   "explanation": "65 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1000001₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-66",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 66₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1000010₂",
+    "1000101₂",
+    "1000000₂",
+    "1000111₂"
+   ],
+   "answer": 0,
+   "explanation": "66 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1000010₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-67",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 67₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1000011₂",
+    "1000110₂",
+    "1000001₂",
+    "1001000₂"
+   ],
+   "answer": 0,
+   "explanation": "67 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1000011₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-68",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 68₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1000100₂",
+    "1000111₂",
+    "1000010₂",
+    "1001001₂"
+   ],
+   "answer": 0,
+   "explanation": "68 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1000100₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-69",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 69₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1000101₂",
+    "1001000₂",
+    "1000011₂",
+    "1001010₂"
+   ],
+   "answer": 0,
+   "explanation": "69 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1000101₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-70",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 70₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1000110₂",
+    "1001001₂",
+    "1000100₂",
+    "1001011₂"
+   ],
+   "answer": 0,
+   "explanation": "70 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1000110₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-71",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 71₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1000111₂",
+    "1001010₂",
+    "1000101₂",
+    "1001100₂"
+   ],
+   "answer": 0,
+   "explanation": "71 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1000111₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-72",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 72₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1001000₂",
+    "1001011₂",
+    "1000110₂",
+    "1001101₂"
+   ],
+   "answer": 0,
+   "explanation": "72 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1001000₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-73",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 73₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1001001₂",
+    "1001100₂",
+    "1000111₂",
+    "1001110₂"
+   ],
+   "answer": 0,
+   "explanation": "73 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1001001₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-74",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 74₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1001010₂",
+    "1001101₂",
+    "1001000₂",
+    "1001111₂"
+   ],
+   "answer": 0,
+   "explanation": "74 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1001010₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-75",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 75₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1001011₂",
+    "1001110₂",
+    "1001001₂",
+    "1010000₂"
+   ],
+   "answer": 0,
+   "explanation": "75 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1001011₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-76",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 76₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1001100₂",
+    "1001111₂",
+    "1001010₂",
+    "1010001₂"
+   ],
+   "answer": 0,
+   "explanation": "76 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1001100₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-77",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 77₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1001101₂",
+    "1010000₂",
+    "1001011₂",
+    "1010010₂"
+   ],
+   "answer": 0,
+   "explanation": "77 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1001101₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-78",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 78₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1001110₂",
+    "1010001₂",
+    "1001100₂",
+    "1010011₂"
+   ],
+   "answer": 0,
+   "explanation": "78 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1001110₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-79",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 79₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1001111₂",
+    "1010010₂",
+    "1001101₂",
+    "1010100₂"
+   ],
+   "answer": 0,
+   "explanation": "79 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1001111₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-80",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 80₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1010000₂",
+    "1010011₂",
+    "1001110₂",
+    "1010101₂"
+   ],
+   "answer": 0,
+   "explanation": "80 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1010000₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-81",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 81₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1010001₂",
+    "1010100₂",
+    "1001111₂",
+    "1010110₂"
+   ],
+   "answer": 0,
+   "explanation": "81 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1010001₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-82",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 82₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1010010₂",
+    "1010101₂",
+    "1010000₂",
+    "1010111₂"
+   ],
+   "answer": 0,
+   "explanation": "82 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1010010₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-83",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 83₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1010011₂",
+    "1010110₂",
+    "1010001₂",
+    "1011000₂"
+   ],
+   "answer": 0,
+   "explanation": "83 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1010011₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-84",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 84₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1010100₂",
+    "1010111₂",
+    "1010010₂",
+    "1011001₂"
+   ],
+   "answer": 0,
+   "explanation": "84 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1010100₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-85",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 85₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1010101₂",
+    "1011000₂",
+    "1010011₂",
+    "1011010₂"
+   ],
+   "answer": 0,
+   "explanation": "85 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1010101₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-86",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 86₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1010110₂",
+    "1011001₂",
+    "1010100₂",
+    "1011011₂"
+   ],
+   "answer": 0,
+   "explanation": "86 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1010110₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-87",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 87₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1010111₂",
+    "1011010₂",
+    "1010101₂",
+    "1011100₂"
+   ],
+   "answer": 0,
+   "explanation": "87 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1010111₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-88",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 88₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1011000₂",
+    "1011011₂",
+    "1010110₂",
+    "1011101₂"
+   ],
+   "answer": 0,
+   "explanation": "88 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1011000₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-89",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 89₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1011001₂",
+    "1011100₂",
+    "1010111₂",
+    "1011110₂"
+   ],
+   "answer": 0,
+   "explanation": "89 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1011001₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-90",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 90₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1011010₂",
+    "1011101₂",
+    "1011000₂",
+    "1011111₂"
+   ],
+   "answer": 0,
+   "explanation": "90 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1011010₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-91",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 91₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1011011₂",
+    "1011110₂",
+    "1011001₂",
+    "1100000₂"
+   ],
+   "answer": 0,
+   "explanation": "91 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1011011₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-92",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 92₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1011100₂",
+    "1011111₂",
+    "1011010₂",
+    "1100001₂"
+   ],
+   "answer": 0,
+   "explanation": "92 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1011100₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-93",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 93₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1011101₂",
+    "1100000₂",
+    "1011011₂",
+    "1100010₂"
+   ],
+   "answer": 0,
+   "explanation": "93 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1011101₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-94",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 94₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1011110₂",
+    "1100001₂",
+    "1011100₂",
+    "1100011₂"
+   ],
+   "answer": 0,
+   "explanation": "94 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1011110₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "binary-95",
+   "topic": "Number Systems",
+   "question": "දශමය සංඛ්‍යාවක් වන 95₁₀ හි ද්විමය (Binary) අගය කුමක්ද?",
+   "options": [
+    "1011111₂",
+    "1100010₂",
+    "1011101₂",
+    "1100100₂"
+   ],
+   "answer": 0,
+   "explanation": "95 සංඛ්‍යාව 2න් බෙදමින් ලැබෙන ශේෂයන් පහළ සිට ඉහළට ලිවීමෙන් 1011111₂ ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "gate-AND00",
+   "topic": "Logic Gates",
+   "question": "AND තර්ක ද්වාරයට A = 0 සහ B = 0 ආදාන ලබා දුන් විට ප්‍රතිදානය (Q) කුමක්ද?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 0,
+   "explanation": "AND සත්‍යතා වගුවට අනුව A=0, B=0 විට ප්‍රතිදානය Q = 0 වේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "gate-AND01",
+   "topic": "Logic Gates",
+   "question": "AND තර්ක ද්වාරයට A = 0 සහ B = 1 ආදාන ලබා දුන් විට ප්‍රතිදානය (Q) කුමක්ද?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 0,
+   "explanation": "AND සත්‍යතා වගුවට අනුව A=0, B=1 විට ප්‍රතිදානය Q = 0 වේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "gate-AND10",
+   "topic": "Logic Gates",
+   "question": "AND තර්ක ද්වාරයට A = 1 සහ B = 0 ආදාන ලබා දුන් විට ප්‍රතිදානය (Q) කුමක්ද?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 0,
+   "explanation": "AND සත්‍යතා වගුවට අනුව A=1, B=0 විට ප්‍රතිදානය Q = 0 වේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "gate-AND11",
+   "topic": "Logic Gates",
+   "question": "AND තර්ක ද්වාරයට A = 1 සහ B = 1 ආදාන ලබා දුන් විට ප්‍රතිදානය (Q) කුමක්ද?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "AND සත්‍යතා වගුවට අනුව A=1, B=1 විට ප්‍රතිදානය Q = 1 වේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "gate-OR00",
+   "topic": "Logic Gates",
+   "question": "OR තර්ක ද්වාරයට A = 0 සහ B = 0 ආදාන ලබා දුන් විට ප්‍රතිදානය (Q) කුමක්ද?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 0,
+   "explanation": "OR සත්‍යතා වගුවට අනුව A=0, B=0 විට ප්‍රතිදානය Q = 0 වේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "gate-OR01",
+   "topic": "Logic Gates",
+   "question": "OR තර්ක ද්වාරයට A = 0 සහ B = 1 ආදාන ලබා දුන් විට ප්‍රතිදානය (Q) කුමක්ද?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "OR සත්‍යතා වගුවට අනුව A=0, B=1 විට ප්‍රතිදානය Q = 1 වේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "gate-OR10",
+   "topic": "Logic Gates",
+   "question": "OR තර්ක ද්වාරයට A = 1 සහ B = 0 ආදාන ලබා දුන් විට ප්‍රතිදානය (Q) කුමක්ද?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "OR සත්‍යතා වගුවට අනුව A=1, B=0 විට ප්‍රතිදානය Q = 1 වේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "gate-OR11",
+   "topic": "Logic Gates",
+   "question": "OR තර්ක ද්වාරයට A = 1 සහ B = 1 ආදාන ලබා දුන් විට ප්‍රතිදානය (Q) කුමක්ද?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "OR සත්‍යතා වගුවට අනුව A=1, B=1 විට ප්‍රතිදානය Q = 1 වේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "gate-NAND00",
+   "topic": "Logic Gates",
+   "question": "NAND තර්ක ද්වාරයට A = 0 සහ B = 0 ආදාන ලබා දුන් විට ප්‍රතිදානය (Q) කුමක්ද?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "NAND සත්‍යතා වගුවට අනුව A=0, B=0 විට ප්‍රතිදානය Q = 1 වේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "gate-NAND01",
+   "topic": "Logic Gates",
+   "question": "NAND තර්ක ද්වාරයට A = 0 සහ B = 1 ආදාන ලබා දුන් විට ප්‍රතිදානය (Q) කුමක්ද?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "NAND සත්‍යතා වගුවට අනුව A=0, B=1 විට ප්‍රතිදානය Q = 1 වේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "gate-NAND10",
+   "topic": "Logic Gates",
+   "question": "NAND තර්ක ද්වාරයට A = 1 සහ B = 0 ආදාන ලබා දුන් විට ප්‍රතිදානය (Q) කුමක්ද?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "NAND සත්‍යතා වගුවට අනුව A=1, B=0 විට ප්‍රතිදානය Q = 1 වේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "gate-NAND11",
+   "topic": "Logic Gates",
+   "question": "NAND තර්ක ද්වාරයට A = 1 සහ B = 1 ආදාන ලබා දුන් විට ප්‍රතිදානය (Q) කුමක්ද?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 0,
+   "explanation": "NAND සත්‍යතා වගුවට අනුව A=1, B=1 විට ප්‍රතිදානය Q = 0 වේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "gate-NOR00",
+   "topic": "Logic Gates",
+   "question": "NOR තර්ක ද්වාරයට A = 0 සහ B = 0 ආදාන ලබා දුන් විට ප්‍රතිදානය (Q) කුමක්ද?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "NOR සත්‍යතා වගුවට අනුව A=0, B=0 විට ප්‍රතිදානය Q = 1 වේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "gate-NOR01",
+   "topic": "Logic Gates",
+   "question": "NOR තර්ක ද්වාරයට A = 0 සහ B = 1 ආදාන ලබා දුන් විට ප්‍රතිදානය (Q) කුමක්ද?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 0,
+   "explanation": "NOR සත්‍යතා වගුවට අනුව A=0, B=1 විට ප්‍රතිදානය Q = 0 වේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "gate-NOR10",
+   "topic": "Logic Gates",
+   "question": "NOR තර්ක ද්වාරයට A = 1 සහ B = 0 ආදාන ලබා දුන් විට ප්‍රතිදානය (Q) කුමක්ද?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 0,
+   "explanation": "NOR සත්‍යතා වගුවට අනුව A=1, B=0 විට ප්‍රතිදානය Q = 0 වේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "gate-NOR11",
+   "topic": "Logic Gates",
+   "question": "NOR තර්ක ද්වාරයට A = 1 සහ B = 1 ආදාන ලබා දුන් විට ප්‍රතිදානය (Q) කුමක්ද?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 0,
+   "explanation": "NOR සත්‍යතා වගුවට අනුව A=1, B=1 විට ප්‍රතිදානය Q = 0 වේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "gate-XOR00",
+   "topic": "Logic Gates",
+   "question": "XOR තර්ක ද්වාරයට A = 0 සහ B = 0 ආදාන ලබා දුන් විට ප්‍රතිදානය (Q) කුමක්ද?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 0,
+   "explanation": "XOR සත්‍යතා වගුවට අනුව A=0, B=0 විට ප්‍රතිදානය Q = 0 වේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "gate-XOR01",
+   "topic": "Logic Gates",
+   "question": "XOR තර්ක ද්වාරයට A = 0 සහ B = 1 ආදාන ලබා දුන් විට ප්‍රතිදානය (Q) කුමක්ද?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "XOR සත්‍යතා වගුවට අනුව A=0, B=1 විට ප්‍රතිදානය Q = 1 වේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "gate-XOR10",
+   "topic": "Logic Gates",
+   "question": "XOR තර්ක ද්වාරයට A = 1 සහ B = 0 ආදාන ලබා දුන් විට ප්‍රතිදානය (Q) කුමක්ද?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "XOR සත්‍යතා වගුවට අනුව A=1, B=0 විට ප්‍රතිදානය Q = 1 වේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "gate-XOR11",
+   "topic": "Logic Gates",
+   "question": "XOR තර්ක ද්වාරයට A = 1 සහ B = 1 ආදාන ලබා දුන් විට ප්‍රතිදානය (Q) කුමක්ද?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 0,
+   "explanation": "XOR සත්‍යතා වගුවට අනුව A=1, B=1 විට ප්‍රතිදානය Q = 0 වේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "py-2-3",
+   "topic": "Programming",
+   "question": "Python කේතය: x = 2; y = 3; print(x * y + 4) හි ප්‍රතිදානය කුමක්ද?",
+   "options": [
+    "10",
+    "9",
+    "14",
+    "8"
+   ],
+   "answer": 0,
+   "explanation": "පළමුව 2 × 3 = 6 ගුණ වී පසුව 4 එකතු වීමෙන් 10 ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "py-2-4",
+   "topic": "Programming",
+   "question": "Python කේතය: x = 2; y = 4; print(x * y + 4) හි ප්‍රතිදානය කුමක්ද?",
+   "options": [
+    "12",
+    "10",
+    "16",
+    "13"
+   ],
+   "answer": 0,
+   "explanation": "පළමුව 2 × 4 = 8 ගුණ වී පසුව 4 එකතු වීමෙන් 12 ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "py-2-5",
+   "topic": "Programming",
+   "question": "Python කේතය: x = 2; y = 5; print(x * y + 4) හි ප්‍රතිදානය කුමක්ද?",
+   "options": [
+    "14",
+    "11",
+    "18",
+    "12"
+   ],
+   "answer": 0,
+   "explanation": "පළමුව 2 × 5 = 10 ගුණ වී පසුව 4 එකතු වීමෙන් 14 ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "py-2-6",
+   "topic": "Programming",
+   "question": "Python කේතය: x = 2; y = 6; print(x * y + 4) හි ප්‍රතිදානය කුමක්ද?",
+   "options": [
+    "16",
+    "12",
+    "20",
+    "14"
+   ],
+   "answer": 0,
+   "explanation": "පළමුව 2 × 6 = 12 ගුණ වී පසුව 4 එකතු වීමෙන් 16 ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "py-2-7",
+   "topic": "Programming",
+   "question": "Python කේතය: x = 2; y = 7; print(x * y + 4) හි ප්‍රතිදානය කුමක්ද?",
+   "options": [
+    "18",
+    "13",
+    "22",
+    "16"
+   ],
+   "answer": 0,
+   "explanation": "පළමුව 2 × 7 = 14 ගුණ වී පසුව 4 එකතු වීමෙන් 18 ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "py-3-3",
+   "topic": "Programming",
+   "question": "Python කේතය: x = 3; y = 3; print(x * y + 4) හි ප්‍රතිදානය කුමක්ද?",
+   "options": [
+    "13",
+    "10",
+    "21",
+    "11"
+   ],
+   "answer": 0,
+   "explanation": "පළමුව 3 × 3 = 9 ගුණ වී පසුව 4 එකතු වීමෙන් 13 ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "py-3-4",
+   "topic": "Programming",
+   "question": "Python කේතය: x = 3; y = 4; print(x * y + 4) හි ප්‍රතිදානය කුමක්ද?",
+   "options": [
+    "16",
+    "11",
+    "24",
+    "14"
+   ],
+   "answer": 0,
+   "explanation": "පළමුව 3 × 4 = 12 ගුණ වී පසුව 4 එකතු වීමෙන් 16 ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "py-3-5",
+   "topic": "Programming",
+   "question": "Python කේතය: x = 3; y = 5; print(x * y + 4) හි ප්‍රතිදානය කුමක්ද?",
+   "options": [
+    "19",
+    "12",
+    "27",
+    "17"
+   ],
+   "answer": 0,
+   "explanation": "පළමුව 3 × 5 = 15 ගුණ වී පසුව 4 එකතු වීමෙන් 19 ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "py-3-6",
+   "topic": "Programming",
+   "question": "Python කේතය: x = 3; y = 6; print(x * y + 4) හි ප්‍රතිදානය කුමක්ද?",
+   "options": [
+    "22",
+    "13",
+    "30",
+    "20"
+   ],
+   "answer": 0,
+   "explanation": "පළමුව 3 × 6 = 18 ගුණ වී පසුව 4 එකතු වීමෙන් 22 ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "py-3-7",
+   "topic": "Programming",
+   "question": "Python කේතය: x = 3; y = 7; print(x * y + 4) හි ප්‍රතිදානය කුමක්ද?",
+   "options": [
+    "25",
+    "14",
+    "33",
+    "23"
+   ],
+   "answer": 0,
+   "explanation": "පළමුව 3 × 7 = 21 ගුණ වී පසුව 4 එකතු වීමෙන් 25 ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "py-4-3",
+   "topic": "Programming",
+   "question": "Python කේතය: x = 4; y = 3; print(x * y + 4) හි ප්‍රතිදානය කුමක්ද?",
+   "options": [
+    "16",
+    "11",
+    "28",
+    "14"
+   ],
+   "answer": 0,
+   "explanation": "පළමුව 4 × 3 = 12 ගුණ වී පසුව 4 එකතු වීමෙන් 16 ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "py-4-4",
+   "topic": "Programming",
+   "question": "Python කේතය: x = 4; y = 4; print(x * y + 4) හි ප්‍රතිදානය කුමක්ද?",
+   "options": [
+    "20",
+    "12",
+    "32",
+    "18"
+   ],
+   "answer": 0,
+   "explanation": "පළමුව 4 × 4 = 16 ගුණ වී පසුව 4 එකතු වීමෙන් 20 ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "py-4-5",
+   "topic": "Programming",
+   "question": "Python කේතය: x = 4; y = 5; print(x * y + 4) හි ප්‍රතිදානය කුමක්ද?",
+   "options": [
+    "24",
+    "13",
+    "36",
+    "22"
+   ],
+   "answer": 0,
+   "explanation": "පළමුව 4 × 5 = 20 ගුණ වී පසුව 4 එකතු වීමෙන් 24 ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "py-4-6",
+   "topic": "Programming",
+   "question": "Python කේතය: x = 4; y = 6; print(x * y + 4) හි ප්‍රතිදානය කුමක්ද?",
+   "options": [
+    "28",
+    "14",
+    "40",
+    "26"
+   ],
+   "answer": 0,
+   "explanation": "පළමුව 4 × 6 = 24 ගුණ වී පසුව 4 එකතු වීමෙන් 28 ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "py-4-7",
+   "topic": "Programming",
+   "question": "Python කේතය: x = 4; y = 7; print(x * y + 4) හි ප්‍රතිදානය කුමක්ද?",
+   "options": [
+    "32",
+    "15",
+    "44",
+    "30"
+   ],
+   "answer": 0,
+   "explanation": "පළමුව 4 × 7 = 28 ගුණ වී පසුව 4 එකතු වීමෙන් 32 ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "py-5-3",
+   "topic": "Programming",
+   "question": "Python කේතය: x = 5; y = 3; print(x * y + 4) හි ප්‍රතිදානය කුමක්ද?",
+   "options": [
+    "19",
+    "12",
+    "35",
+    "17"
+   ],
+   "answer": 0,
+   "explanation": "පළමුව 5 × 3 = 15 ගුණ වී පසුව 4 එකතු වීමෙන් 19 ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "py-5-4",
+   "topic": "Programming",
+   "question": "Python කේතය: x = 5; y = 4; print(x * y + 4) හි ප්‍රතිදානය කුමක්ද?",
+   "options": [
+    "24",
+    "13",
+    "40",
+    "22"
+   ],
+   "answer": 0,
+   "explanation": "පළමුව 5 × 4 = 20 ගුණ වී පසුව 4 එකතු වීමෙන් 24 ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "py-5-5",
+   "topic": "Programming",
+   "question": "Python කේතය: x = 5; y = 5; print(x * y + 4) හි ප්‍රතිදානය කුමක්ද?",
+   "options": [
+    "29",
+    "14",
+    "45",
+    "27"
+   ],
+   "answer": 0,
+   "explanation": "පළමුව 5 × 5 = 25 ගුණ වී පසුව 4 එකතු වීමෙන් 29 ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "py-5-6",
+   "topic": "Programming",
+   "question": "Python කේතය: x = 5; y = 6; print(x * y + 4) හි ප්‍රතිදානය කුමක්ද?",
+   "options": [
+    "34",
+    "15",
+    "50",
+    "32"
+   ],
+   "answer": 0,
+   "explanation": "පළමුව 5 × 6 = 30 ගුණ වී පසුව 4 එකතු වීමෙන් 34 ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "py-5-7",
+   "topic": "Programming",
+   "question": "Python කේතය: x = 5; y = 7; print(x * y + 4) හි ප්‍රතිදානය කුමක්ද?",
+   "options": [
+    "39",
+    "16",
+    "55",
+    "37"
+   ],
+   "answer": 0,
+   "explanation": "පළමුව 5 × 7 = 35 ගුණ වී පසුව 4 එකතු වීමෙන් 39 ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "py-6-3",
+   "topic": "Programming",
+   "question": "Python කේතය: x = 6; y = 3; print(x * y + 4) හි ප්‍රතිදානය කුමක්ද?",
+   "options": [
+    "22",
+    "13",
+    "42",
+    "20"
+   ],
+   "answer": 0,
+   "explanation": "පළමුව 6 × 3 = 18 ගුණ වී පසුව 4 එකතු වීමෙන් 22 ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "py-6-4",
+   "topic": "Programming",
+   "question": "Python කේතය: x = 6; y = 4; print(x * y + 4) හි ප්‍රතිදානය කුමක්ද?",
+   "options": [
+    "28",
+    "14",
+    "48",
+    "26"
+   ],
+   "answer": 0,
+   "explanation": "පළමුව 6 × 4 = 24 ගුණ වී පසුව 4 එකතු වීමෙන් 28 ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "py-6-5",
+   "topic": "Programming",
+   "question": "Python කේතය: x = 6; y = 5; print(x * y + 4) හි ප්‍රතිදානය කුමක්ද?",
+   "options": [
+    "34",
+    "15",
+    "54",
+    "32"
+   ],
+   "answer": 0,
+   "explanation": "පළමුව 6 × 5 = 30 ගුණ වී පසුව 4 එකතු වීමෙන් 34 ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "py-6-6",
+   "topic": "Programming",
+   "question": "Python කේතය: x = 6; y = 6; print(x * y + 4) හි ප්‍රතිදානය කුමක්ද?",
+   "options": [
+    "40",
+    "16",
+    "60",
+    "38"
+   ],
+   "answer": 0,
+   "explanation": "පළමුව 6 × 6 = 36 ගුණ වී පසුව 4 එකතු වීමෙන් 40 ලැබේ."
+  },
+  {
+   "grade": "Both",
+   "source": "practice",
+   "type": "mcq",
+   "id": "py-6-7",
+   "topic": "Programming",
+   "question": "Python කේතය: x = 6; y = 7; print(x * y + 4) හි ප්‍රතිදානය කුමක්ද?",
+   "options": [
+    "46",
+    "17",
+    "66",
+    "44"
+   ],
+   "answer": 0,
+   "explanation": "පළමුව 6 × 7 = 42 ගුණ වී පසුව 4 එකතු වීමෙන් 46 ලැබේ."
+  }
+ ]
+}

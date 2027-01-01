@@ -1,0 +1,68 @@
+                        <div id="nd-python" class="ndp">
+                          <div class="ndp-tools">
+                            <div class="ndp-files">
+                              <select id="py-example" aria-label="Python examples"></select>
+                              <input id="py-file" type="file" accept=".py,.txt,text/plain" hidden>
+                              <button type="button" id="py-open" title="Open a Python file">
+                                <svg viewBox="0 0 24 24"><path d="M3 19V5a1 1 0 0 1 1-1h6l2 3h7a1 1 0 0 1 1 1v2M3 19l3-8h16l-3 8z"/></svg>Open .py
+                              </button>
+                              <button type="button" id="py-save" title="Download a .py file (Ctrl+S)">
+                                <svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Save .py
+                              </button>
+                            </div>
+                            <span class="ndp-note" data-si="ඔබේ code එක මේ browser එකේ ස්වයංක්‍රීයව සුරැකේ." data-en="Your draft is saved in this browser.">ඔබේ code එක මේ browser එකේ ස්වයංක්‍රීයව සුරැකේ.</span>
+                          </div>
+                          <div class="ndp-grid">
+                            <div class="ndp-source">
+                              <div class="ndp-heading">
+                                <label for="py-code"><svg viewBox="0 0 24 24"><path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></svg><span id="py-name">main.py</span></label>
+                                <span id="py-cursor">Ln 1, Col 1</span>
+                              </div>
+                              <div class="ndp-editor">
+                                <pre id="py-lines" aria-hidden="true"></pre>
+                                <div class="ndp-text">
+                                  <pre id="py-highlight" aria-hidden="true"></pre>
+                                  <textarea id="py-code" rows="15" autocomplete="off" spellcheck="false" autocorrect="off" autocapitalize="off" wrap="off" aria-label="Python source code" maxlength="100000"></textarea>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="ndp-actions">
+                              <button type="button" id="py-check" title="Check syntax without running">
+                                <svg viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></svg>Check
+                              </button>
+                              <button type="button" id="py-run" title="Run Program (F9 or Ctrl+Enter)">
+                                <svg viewBox="0 0 24 24"><path d="M6 4v16l14-8z" fill="currentColor"/></svg>Run Program<kbd>F9</kbd>
+                              </button>
+                              <button type="button" id="py-stop" hidden>
+                                <svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2" fill="currentColor"/></svg>Stop
+                              </button>
+                            </div>
+                            <div class="ndp-terminal">
+                              <div class="ndp-heading">
+                                <h3><svg viewBox="0 0 24 24"><path d="m3 5 7 7-7 7m10-1h8"/></svg>Console</h3>
+                                <span id="py-status" role="status" data-state="idle">Ready</span>
+                              </div>
+                              <div class="ndp-screen">
+                                <div id="py-empty">
+                                  <b>Run Program</b>
+                                  <p data-si="කේතය ලියා Run Program ඔබන්න. input() සඳහා ඉල්ලන අගය මෙතැන දී Enter ඔබන්න." data-en="Run your code. When input() requests a value, type it here and press Enter.">කේතය ලියා Run Program ඔබන්න. input() සඳහා ඉල්ලන අගය මෙතැන දී Enter ඔබන්න.</p>
+                                </div>
+                                <pre id="py-output" tabindex="0" aria-label="Console output"></pre>
+                                <div id="py-message" role="alert" hidden></div>
+                                <form id="py-input-form" hidden>
+                                  <label for="py-input" id="py-prompt"></label>
+                                  <div>
+                                    <input id="py-input" type="text" enterkeyhint="send" autocapitalize="off" autocomplete="off" spellcheck="false" maxlength="4096">
+                                    <button type="submit" id="py-send">Enter <svg viewBox="0 0 24 24"><path d="M20 5v10H4m6-6-6 6 6 6"/></svg></button>
+                                  </div>
+                                </form>
+                              </div>
+                            </div>
+                          </div>
+                          <details class="ndp-guide">
+  <summary data-si="Python භාවිත කරන හැටි" data-en="Using Python">Python භාවිත කරන හැටි</summary>
+  <p data-si="උදාහරණයක් තෝරන්න හෝ .py ගොනුවක් විවෘත කරන්න. Check මඟින් වාක්‍ය රටාව පරීක්ෂා කරන්න. Run Program හෝ F9 ඔබන්න." data-en="Choose an example or open a .py file. Check tests syntax. Run with F9 or Ctrl+Enter.">උදාහරණයක් තෝරන්න හෝ .py ගොනුවක් විවෘත කරන්න. Check මඟින් වාක්‍ය රටාව පරීක්ෂා කරන්න. Run Program හෝ F9 ඔබන්න.</p>
+  <p>input() මඟින් අගයක් ඉල්ලන විට Console එකට එය ලියා Enter ඔබන්න. Stop මඟින් වැඩසටහන නවත්වන්න. Ctrl+S මඟින් ගොනුව සුරකින්න.</p>
+  <p>MicroPython · Python 3 console exercises. Some desktop modules and syntax differ. No pip, GUI or local disk access. Use your own trusted code.</p>
+</details>
+</div>

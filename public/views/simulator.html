@@ -1,0 +1,157 @@
+<section id="view-simulator" class="module-view hidden space-y-6">
+                    <div>
+                        <h1 class="text-2xl font-extrabold text-slate-900">Practical ICT Simulator</h1>
+                        <p class="text-xs sm:text-sm text-slate-500">Number Systems, Logic Gates, Spreadsheet Formulas සහ Database SQL Queries ප්‍රායෝගිකව අත්හදා බලන්න.</p>
+                    </div>
+
+                    <!-- Simulator Selector Pills -->
+                    <div class="flex flex-wrap gap-2">
+                        <button onclick="switchSimTab('sysunit')" id="sim-tab-sysunit" class="sim-nav px-4 py-2.5 rounded-xl bg-[#0F172A] text-white font-bold text-xs">🖥️ System Unit Explorer (පද්ධති ඒකකය)</button>
+                        <button onclick="switchSimTab('logic')" id="sim-tab-logic" class="sim-nav px-4 py-2.5 rounded-xl bg-white border border-slate-200 text-slate-700 font-bold text-xs">⚡ Logic Gates Circuit</button>
+                        <button onclick="switchSimTab('numbers')" id="sim-tab-numbers" class="sim-nav px-4 py-2.5 rounded-xl bg-white border border-slate-200 text-slate-700 font-bold text-xs">🔢 Number System Converter</button>
+                        <button onclick="switchSimTab('excel')" id="sim-tab-excel" class="sim-nav px-4 py-2.5 rounded-xl bg-white border border-slate-200 text-slate-700 font-bold text-xs">📊 Spreadsheet Formulas</button>
+                        <button onclick="switchSimTab('sql')" id="sim-tab-sql" class="sim-nav px-4 py-2.5 rounded-xl bg-white border border-slate-200 text-slate-700 font-bold text-xs">🗄️ SQL Database Sandbox</button>
+                    </div>
+
+                    <!-- Sim 0: System Unit Explorer & Virtual PC Lab (Sinhala) -->
+                    <div data-preview="true" id="sim-panel-sysunit" class="sim-panel bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-card space-y-5">
+                        <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-100">
+                            <div>
+                                <span class="px-2.5 py-0.5 rounded-full bg-blue-50 text-blue-700 text-[11px] font-bold">Grade 10 & 11 ICT • Hardware Lab</span>
+                                <h2 data-l="title" class="text-lg sm:text-xl font-extrabold text-slate-900 mt-1">පරිගණක පද්ධති ඒකකය (System Unit Explorer & Virtual PC Lab)</h2>
+                                <p data-l="sub" class="text-xs text-slate-500">පරිගණකයේ අභ්‍යන්තර කොටස්, දත්ත ගමන් කරන ආකාරය සහ පරිගණකයක් එකලස් කරන හැටි සිංහලෙන් ඉගෙන ගන්න.</p>
+                            </div>
+                            <div class="flex flex-wrap items-center gap-1.5">
+                                <div role="group" aria-label="Language" class="flex items-center gap-1 p-1 rounded-xl bg-slate-100 border border-slate-200 mr-1">
+                                    <span class="pl-1.5 text-sm" aria-hidden="true">🌐</span>
+                                    <button data-lang-btn="si" onclick="setLabLang('si')" class="px-3 py-1.5 rounded-lg text-xs font-bold">සිංහල</button>
+                                    <button data-lang-btn="en" onclick="setLabLang('en')" class="px-3 py-1.5 rounded-lg text-xs font-bold">English</button>
+                                </div>
+                                <button onclick="switchSysUnitMode('explore')" id="su-mode-explore" data-l="m1" class="su-mode-btn px-3.5 py-2 rounded-xl bg-blue-600 text-white font-bold text-xs">1. කොටස් හඳුනාගැනීම</button>
+                                <button onclick="switchSysUnitMode('flow')" id="su-mode-flow" data-l="m2" class="su-mode-btn px-3.5 py-2 rounded-xl bg-slate-100 text-slate-700 font-bold text-xs">2. දත්ත ගමන් කරන හැටි</button>
+                                <button onclick="switchSysUnitMode('build')" id="su-mode-build" data-l="m3" class="su-mode-btn px-3.5 py-2 rounded-xl bg-slate-100 text-slate-700 font-bold text-xs">3. එකලස් කරමු & ප්‍රශ්න</button>
+                            </div>
+                        </div>
+
+                        <div id="lite-lab" hidden></div>
+                        <!-- 3D EXPLORER -->
+                        <div id="su-view-explore" class="pcl-view space-y-4">
+                            <div id="pcl-chips" class="pcl-chips" role="tablist" aria-label="3D components"></div>
+                            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+                                <div class="lg:col-span-8"><div id="pcl-slot-explore" class="pcl-slot"></div></div>
+                                <aside id="pcl-info" class="lg:col-span-4 bg-white rounded-2xl border border-slate-200 p-5 pcl-info" aria-live="polite"></aside>
+                            </div>
+                        </div>
+
+                        <!-- SUB-TAB 2: LIVE DATA FLOW & BOOT SIMULATOR -->
+                        <div id="su-view-flow" class="hidden space-y-5">
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-2.5">
+                                <button onclick="runSysUnitSimulation('boot')" id="sim-flow-btn-boot" class="p-3 rounded-xl border-2 border-blue-600 bg-blue-50 text-left transition">
+                                    <span class="text-[11px] font-bold text-blue-600 block">Simulation 01</span>
+                                    <span data-l="f1" class="text-xs font-extrabold text-slate-900">1. පරිගණකය පණ ගැන්වීම (Boot Process)</span>
+                                </button>
+                                <button onclick="runSysUnitSimulation('calc')" id="sim-flow-btn-calc" class="p-3 rounded-xl border-2 border-slate-200 bg-white hover:border-blue-400 text-left transition">
+                                    <span class="text-[11px] font-bold text-emerald-600 block">Simulation 02</span>
+                                    <span data-l="f2" class="text-xs font-extrabold text-slate-900">2. ගණිතමය ගැටලුවක් විසඳීම (CPU + RAM)</span>
+                                </button>
+                                <button onclick="runSysUnitSimulation('save')" id="sim-flow-btn-save" class="p-3 rounded-xl border-2 border-slate-200 bg-white hover:border-blue-400 text-left transition">
+                                    <span class="text-[11px] font-bold text-amber-600 block">Simulation 03</span>
+                                    <span data-l="f3" class="text-xs font-extrabold text-slate-900">3. ගොනුවක් සුරැකීම (RAM → Storage)</span>
+                                </button>
+                            </div>
+
+                            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+                                <div class="lg:col-span-7"><div id="pcl-slot-flow" class="pcl-slot"></div></div>
+                                <div class="lg:col-span-5 bg-white rounded-2xl border border-slate-200 p-5 space-y-3">
+                                    <div class="flex items-center justify-between">
+                                        <span data-l="stepsLbl" class="px-2.5 py-0.5 rounded bg-blue-100 text-blue-700 font-bold text-[11px]">පියවරෙන් පියවර විස්තරය</span>
+                                        <span id="su-flow-step-badge" class="font-mono text-xs font-bold text-slate-500">Step 1/4</span>
+                                    </div>
+                                    <h3 id="su-flow-title" class="text-base font-extrabold text-slate-900">පරිගණකය පණ ගැන්වීම (Boot Process)</h3>
+                                    <div id="su-flow-steps-list" class="space-y-2 text-xs"></div>
+                                    <button onclick="replayCurrentFlow()" data-l="replay" class="w-full py-2.5 rounded-xl bg-[#0F172A] hover:bg-slate-800 text-white font-bold text-xs">🔄 නැවත ක්‍රියාත්මක කරන්න (Replay)</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- SUB-TAB 3: VIRTUAL PC ASSEMBLY & O/L SINHALA QUIZ -->
+                        <div id="su-view-build" class="hidden space-y-6">
+                            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+                                <div class="lg:col-span-7 space-y-4">
+                                    <div id="pcl-slot-build" class="pcl-slot"></div>
+                                    <div id="pcl-asm" class="bg-white rounded-2xl border border-slate-200 p-5"></div>
+                                </div>
+
+                                <!-- 6-Question Sinhala O/L Hardware Quiz -->
+                                <div class="lg:col-span-5 bg-slate-50 rounded-2xl border border-slate-200 p-5 space-y-4">
+                                    <div class="flex items-center justify-between">
+                                        <h3 data-l="quizH" class="text-sm font-extrabold text-slate-900">📝 O/L ICT දෘඪාංග ප්‍රශ්න</h3>
+                                        <span id="su-quiz-badge" class="px-2.5 py-0.5 rounded bg-blue-100 text-blue-700 font-mono font-bold text-xs">1 / 6</span>
+                                    </div>
+                                    <p id="su-q-text" class="text-xs sm:text-sm font-bold text-slate-900 leading-relaxed"></p>
+                                    <div id="su-q-options" class="space-y-2"></div>
+                                    <div id="su-q-exp" class="hidden p-3 rounded-xl bg-blue-50 border border-blue-200 text-xs text-slate-700"></div>
+                                    <div class="flex items-center justify-between pt-2">
+                                        <span id="su-q-score-lbl" class="text-xs font-bold text-emerald-600">ලකුණු: 0 / 6</span>
+                                        <button id="su-q-next" onclick="nextSysUnitQuiz()" class="hidden px-4 py-2 rounded-xl bg-blue-600 text-white font-bold text-xs">ඊළඟ ප්‍රශ්නය →</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sim 1: Logic Gates -->
+                    <div id="sim-panel-logic" class="sim-panel hidden bg-white rounded-2xl border border-slate-200 p-6 shadow-card space-y-5">
+                        <div><h2 class="text-lg font-extrabold text-slate-900">⚡ Logic Gates Circuit</h2><p class="text-xs text-slate-500">Gate එකක් තෝරා Input A, B මාරු කර Output (Q) බලන්න.</p></div>
+                        <div class="flex flex-wrap gap-1.5"><button onclick="chooseGate('AND')" class="gate-btn px-3 py-1.5 rounded-lg font-mono font-bold text-xs bg-blue-600 text-white">AND</button><button onclick="chooseGate('OR')" class="gate-btn px-3 py-1.5 rounded-lg font-mono font-bold text-xs bg-slate-100 text-slate-700">OR</button><button onclick="chooseGate('NOT')" class="gate-btn px-3 py-1.5 rounded-lg font-mono font-bold text-xs bg-slate-100 text-slate-700">NOT</button><button onclick="chooseGate('NAND')" class="gate-btn px-3 py-1.5 rounded-lg font-mono font-bold text-xs bg-slate-100 text-slate-700">NAND</button><button onclick="chooseGate('NOR')" class="gate-btn px-3 py-1.5 rounded-lg font-mono font-bold text-xs bg-slate-100 text-slate-700">NOR</button><button onclick="chooseGate('XOR')" class="gate-btn px-3 py-1.5 rounded-lg font-mono font-bold text-xs bg-slate-100 text-slate-700">XOR</button><button onclick="chooseGate('XNOR')" class="gate-btn px-3 py-1.5 rounded-lg font-mono font-bold text-xs bg-slate-100 text-slate-700">XNOR</button></div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                            <div class="rounded-2xl bg-[#0F172A] p-4 text-white space-y-3">
+                                <div class="flex gap-2"><button id="sim-btn-A" onclick="flipSimInput('A')" class="px-3 py-2 rounded-xl bg-blue-600 font-mono font-bold text-xs"></button><button id="sim-btn-B" onclick="flipSimInput('B')" class="px-3 py-2 rounded-xl bg-blue-600 font-mono font-bold text-xs"></button></div>
+                                <div id="sim-svg-box" class="flex justify-center overflow-x-auto"></div>
+                                <p id="sim-bool-formula" class="font-mono text-xs text-sky-300"></p>
+                            </div>
+                            <div class="overflow-x-auto"><table class="w-full text-xs font-mono border-collapse text-center"><thead class="bg-slate-100/80"><tr><th class="border p-2">A</th><th id="tt-col-b" class="border p-2">B</th><th class="border p-2">Q</th></tr></thead><tbody id="tt-rows"></tbody></table></div>
+                        </div>
+                    </div>
+
+                    <!-- Sim 2: Number systems -->
+                    <div id="sim-panel-numbers" class="sim-panel hidden bg-white rounded-2xl border border-slate-200 p-6 shadow-card space-y-5">
+                        <div><h2 class="text-lg font-extrabold text-slate-900">🔢 Number System Converter</h2><p class="text-xs text-slate-500">Binary, Octal, Decimal සහ Hexadecimal අතර පරිවර්තනය කරන්න.</p></div>
+                        <div class="flex flex-wrap gap-3 items-end">
+                            <label class="text-xs font-bold text-slate-700">Number<input id="conv-input" value="25" oninput="runNumberConverter()" class="block mt-1 p-2.5 rounded-xl bg-slate-50 border border-slate-200 font-mono text-sm focus:outline-none focus:border-blue-500"></label>
+                            <label class="text-xs font-bold text-slate-700">From base<select id="conv-base" onchange="runNumberConverter()" class="block mt-1 p-2.5 rounded-xl bg-slate-50 border border-slate-200 font-mono text-sm focus:outline-none focus:border-blue-500"><option value="10">Decimal (10)</option><option value="2">Binary (2)</option><option value="8">Octal (8)</option><option value="16">Hex (16)</option></select></label>
+                        </div>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+                            <div class="rounded-2xl bg-[#0F172A] text-white p-4"><p class="text-[11px] text-sky-300 font-bold">Binary</p><p id="out-bin" class="font-mono font-extrabold break-all"></p></div>
+                            <div class="rounded-2xl bg-[#0F172A] text-white p-4"><p class="text-[11px] text-sky-300 font-bold">Octal</p><p id="out-oct" class="font-mono font-extrabold break-all"></p></div>
+                            <div class="rounded-2xl bg-[#0F172A] text-white p-4"><p class="text-[11px] text-sky-300 font-bold">Decimal</p><p id="out-dec" class="font-mono font-extrabold break-all"></p></div>
+                            <div class="rounded-2xl bg-[#0F172A] text-white p-4"><p class="text-[11px] text-sky-300 font-bold">Hex</p><p id="out-hex" class="font-mono font-extrabold break-all"></p></div>
+                        </div>
+                        <pre id="conv-working" class="p-4 rounded-xl bg-[#0F172A] text-emerald-300 font-mono text-xs overflow-x-auto whitespace-pre-wrap"></pre>
+                    </div>
+
+                    <!-- Sim 3: Spreadsheet -->
+                    <div id="sim-panel-excel" class="sim-panel hidden bg-white rounded-2xl border border-slate-200 p-6 shadow-card space-y-5">
+                        <div><h2 class="text-lg font-extrabold text-slate-900">📊 Spreadsheet Formulas</h2><p class="text-xs text-slate-500">B2:B6 පරාසයට formula යොදා ප්‍රතිඵලය බලන්න.</p></div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                            <div class="overflow-x-auto"><table id="excel-sheet" class="w-full border-collapse text-xs"></table></div>
+                            <div class="space-y-3">
+                                <input id="excel-formula-input" value="=SUM(B2:B6)" oninput="evaluateExcelFormula()" class="w-full p-2.5 rounded-xl bg-slate-50 border border-slate-200 font-mono text-sm focus:outline-none focus:border-blue-500">
+                                <div class="flex flex-wrap gap-2"><button onclick="setExcelPreset(&quot;=SUM(B2:B6)&quot;)" class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 font-mono font-bold text-xs">SUM</button><button onclick="setExcelPreset(&quot;=AVERAGE(B2:B6)&quot;)" class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 font-mono font-bold text-xs">AVERAGE</button><button onclick="setExcelPreset(&quot;=MAX(B2:B6)&quot;)" class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 font-mono font-bold text-xs">MAX</button><button onclick="setExcelPreset(&quot;=MIN(B2:B6)&quot;)" class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 font-mono font-bold text-xs">MIN</button><button onclick="setExcelPreset(&quot;=COUNT(B2:B6)&quot;)" class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 font-mono font-bold text-xs">COUNT</button></div>
+                                <div class="rounded-2xl bg-[#0F172A] text-white p-4"><p class="text-[11px] text-sky-300 font-bold">Result</p><p id="excel-result-val" class="text-3xl font-mono font-extrabold"></p></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sim 4: SQL -->
+                    <div id="sim-panel-sql" class="sim-panel hidden bg-white rounded-2xl border border-slate-200 p-6 shadow-card space-y-4">
+                        <div><h2 class="text-lg font-extrabold text-slate-900">🗄️ SQL Database Sandbox</h2><p class="text-xs text-slate-500">Table: <span class="font-mono font-bold">students (ID, Name, Grade, Marks)</span></p></div>
+                        <input id="sql-query-input" value="SELECT * FROM students;" class="w-full p-2.5 rounded-xl bg-slate-50 border border-slate-200 font-mono text-sm focus:outline-none focus:border-blue-500">
+                        <div class="flex flex-wrap gap-2">
+                            <button onclick="executeSqlQuery()" class="px-4 py-2 rounded-xl bg-blue-600 text-white font-bold text-xs">▶ Run Query</button>
+                            <button onclick="runSqlPreset('SELECT * FROM students WHERE Marks >= 80;')" class="px-3 py-2 rounded-xl bg-slate-100 text-slate-700 font-mono font-bold text-[11px]">Marks &gt;= 80</button>
+                            <button onclick="runSqlPreset('SELECT Name, Marks FROM students WHERE Grade = 11;')" class="px-3 py-2 rounded-xl bg-slate-100 text-slate-700 font-mono font-bold text-[11px]">Grade 11 (Name, Marks)</button>
+                        </div>
+                        <div id="sql-output-table" class="overflow-x-auto"></div>
+                    </div>
+                </section>

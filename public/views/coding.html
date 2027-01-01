@@ -1,0 +1,44 @@
+<section id="view-coding" class="module-view hidden space-y-6">
+    <div>
+        <h1 class="text-2xl font-extrabold text-slate-900">Coding Lab — Live Code Playground</h1>
+        <p class="text-xs sm:text-sm text-slate-500">HTML, CSS, JavaScript වෙබ් පිටු සහ Python / Charm Pascal ක්‍රමලේඛන Browser එක ඇතුළේම Run කරන්න.</p>
+    </div>
+
+    <!-- Mode Switcher -->
+    <div class="flex flex-wrap gap-2">
+        <button onclick="switchCodingMode('web')" id="code-tab-web" class="px-4 py-2.5 rounded-xl bg-[#0F172A] text-white font-bold text-xs">🌐 HTML / CSS / JS</button>
+        <button onclick="switchCodingMode('algo')" id="code-tab-algo" class="px-4 py-2.5 rounded-xl bg-white border border-slate-200 text-slate-700 font-bold text-xs">🐍 Python</button>
+        <button onclick="switchCodingMode('pascal')" id="code-tab-pascal" class="px-4 py-2.5 rounded-xl bg-white border border-slate-200 text-slate-700 font-bold text-xs">Charm Pascal</button>
+    </div>
+
+    <!-- Web Playground -->
+    <div id="coding-web-panel" class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-card space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-xs font-bold text-slate-600">Templates:</span>
+            <div class="flex flex-wrap gap-2">
+                <button onclick="loadWebTemplate('hello')" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-bold">Hello World</button>
+                <button onclick="loadWebTemplate('styled')" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-bold">CSS Styled Card</button>
+                <button onclick="loadWebTemplate('js')" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-bold">JS Calculator</button>
+                <button onclick="loadWebTemplate('table')" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-bold">O/L HTML Table</button>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+            <div>
+                <div class="flex items-center justify-between mb-1.5">
+                    <span class="text-xs font-bold text-slate-500">Editor (HTML + CSS + JS)</span>
+                    <button onclick="runWebCode()" class="px-3 py-1 rounded-lg bg-emerald-600 text-white text-xs font-bold">▶ Run Code</button>
+                </div>
+                <textarea id="web-code-input" oninput="runWebCode()" rows="13" class="w-full p-4 rounded-xl bg-[#0F172A] text-emerald-400 font-mono text-xs leading-relaxed focus:outline-none"></textarea>
+            </div>
+            <div>
+                <span class="block text-xs font-bold text-slate-500 mb-1.5">Live Output Preview</span>
+                <iframe sandbox="allow-scripts" id="web-code-preview" class="w-full h-[290px] rounded-xl border border-slate-200 bg-white"></iframe>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="coding-algo-panel" class="hidden bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-card"></div>
+    <div id="coding-pascal-panel" class="hidden bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-card"></div>
+</section>

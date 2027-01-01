@@ -1,0 +1,115 @@
+<section id="view-quiz" class="module-view hidden space-y-6">
+                    <div id="quiz-lobby" class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-card space-y-6">
+                        <div class="flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-slate-100">
+                            <div>
+                                <span class="text-xs font-bold text-blue-600 uppercase">Interactive Assessment Engine</span>
+                                <h1 class="text-2xl font-extrabold text-slate-900 mt-1">ICT Quiz Arena</h1>
+                                <p class="text-xs sm:text-sm text-slate-500">MCQ සහ True/False ප්‍රශ්නවලට පිළිතුරු දී පැහැදිලි කිරීම් සමඟ ලකුණු ලබාගන්න.</p>
+                            </div>
+                            <button onclick="startDailyFiveChallenge()" class="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-white font-bold text-xs shadow-xs">
+                                ⚡ Daily 5-Question Challenge
+                            </button>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">Topic (මාතෘකාව)</label>
+                                <select id="q-topic" class="w-full p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs sm:text-sm font-semibold">
+                                    <option value="all">🌟 All Mixed O/L ICT</option>
+                                    <option value="numbers">🔢 Number Systems</option>
+                                    <option value="logic">⚡ Logic Gates & Circuits</option>
+                                    <option value="programming">💻 Programming & Flowcharts</option>
+                                    <option value="hardware">🖥️ Hardware, OS & Networks</option>
+                                    <option value="teacher">👨‍🏫 Teacher Added Questions</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">Question Type</label>
+                                <select id="q-type" class="w-full p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs sm:text-sm font-semibold">
+                                    <option value="mixed">MCQ + True / False</option>
+                                    <option value="mcq">Multiple Choice (MCQ)</option>
+                                    <option value="tf">True / False Only</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">Number of Questions</label>
+                                <select id="q-count" class="w-full p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs sm:text-sm font-semibold">
+                                    <option value="5">5 Questions</option>
+                                    <option value="10" selected>10 Questions</option>
+                                    <option value="20">20 Questions</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">Timer Mode</label>
+                                <select id="q-timer-mode" class="w-full p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs sm:text-sm font-semibold">
+                                    <option value="timed">⏱️ Timed (45s / Question)</option>
+                                    <option value="untimed">💡 Relaxed Practice</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <button onclick="launchQuiz()" class="px-7 py-3.5 rounded-xl bg-[#0F172A] hover:bg-slate-800 text-white font-bold text-xs sm:text-sm transition">
+                            🚀 Start Quiz Session
+                        </button>
+                    </div>
+
+                    <!-- Active Quiz Box -->
+                    <div id="quiz-stage" class="hidden bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-card space-y-6">
+                        <div class="flex items-center justify-between pb-4 border-b border-slate-100">
+                            <div class="flex items-center gap-2">
+                                <span id="q-step-badge" class="px-3 py-1 rounded-lg bg-blue-50 text-blue-700 font-mono font-bold text-xs">1 / 10</span>
+                                <span id="q-cat-badge" class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600 font-semibold text-xs">Topic</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <span id="q-clock-box" class="px-3 py-1 rounded-lg bg-rose-50 text-rose-600 font-mono font-bold text-xs">⏱️ 07:30</span>
+                                <button onclick="resetQuizArena()" class="text-xs font-bold text-slate-400 hover:text-rose-600">Quit</button>
+                            </div>
+                        </div>
+
+                        <div class="space-y-4">
+                            <h2 id="q-prompt" class="text-base sm:text-lg font-extrabold text-slate-900 leading-relaxed"></h2>
+                            <div id="q-diagram" class="hidden p-4 rounded-xl bg-[#0F172A] text-white flex justify-center overflow-x-auto"></div>
+                        </div>
+
+                        <div id="q-choices" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+
+                        <div id="q-explanation-card" class="hidden p-4 rounded-xl bg-blue-50 border border-blue-200 space-y-1">
+                            <p class="text-xs font-extrabold text-blue-800">💡 පැහැදිලි කිරීම (Explanation):</p>
+                            <p id="q-explanation-text" class="text-xs sm:text-sm text-slate-700"></p>
+                        </div>
+
+                        <div class="flex items-center justify-between pt-3 border-t border-slate-100">
+                            <span id="q-feedback-msg" class="text-xs font-bold"></span>
+                            <button id="q-next-btn" onclick="nextQuizQuestion()" class="hidden px-6 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs sm:text-sm">
+                                Next Question →
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Quiz Results Summary -->
+                    <div id="quiz-summary" class="hidden bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-card space-y-6">
+                        <div class="text-center space-y-2 pb-4 border-b border-slate-100">
+                            <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold">Quiz Completed!</span>
+                            <h2 class="text-2xl font-extrabold text-slate-900">Your Performance Summary</h2>
+                        </div>
+                        <div class="grid grid-cols-3 gap-4 text-center max-w-lg mx-auto">
+                            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                                <p class="text-xs text-slate-400">Score</p>
+                                <p id="sum-score" class="text-2xl font-mono font-extrabold text-blue-600 mt-1">8/10</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                                <p class="text-xs text-slate-400">Percentage</p>
+                                <p id="sum-pct" class="text-2xl font-mono font-extrabold text-emerald-600 mt-1">80%</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                                <p class="text-xs text-slate-400">XP Earned</p>
+                                <p id="sum-xp" class="text-2xl font-mono font-extrabold text-amber-500 mt-1">+160</p>
+                            </div>
+                        </div>
+                        <div id="sum-review-list" class="space-y-2.5 max-h-72 overflow-y-auto"></div>
+                        <div class="flex flex-wrap gap-3">
+                            <button onclick="retrySameQuiz()" class="px-5 py-2.5 rounded-xl bg-blue-600 text-white font-bold text-xs">🔄 Retry Same Questions</button>
+                            <button onclick="resetQuizArena()" class="px-5 py-2.5 rounded-xl bg-[#0F172A] text-white font-bold text-xs">New Quiz Setup</button>
+                        </div>
+                    </div>
+                </section>

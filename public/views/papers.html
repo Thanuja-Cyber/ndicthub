@@ -1,0 +1,15 @@
+<section id="view-papers" class="module-view hidden space-y-6">
+                    <div class="flex flex-wrap items-center justify-between gap-4">
+                        <div>
+                            <h1 class="text-2xl font-extrabold text-slate-900">Paper Master — O/L Exam Preparation</h1>
+                            <p class="text-xs sm:text-sm text-slate-500">Past Papers, Term Papers, Model Papers, Timed Mock Exams සහ YouTube Paper Discussions.</p>
+                        </div>
+                        <div class="flex gap-2">
+                            <button onclick="filterPapers('All')" class="paper-filter px-3.5 py-2 rounded-xl bg-[#0F172A] text-white text-xs font-bold">All Papers</button>
+                            <button onclick="filterPapers('Grade 10')" class="paper-filter px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-600 text-xs font-bold">Grade 10</button>
+                            <button onclick="filterPapers('Grade 11')" class="paper-filter px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-600 text-xs font-bold">Grade 11</button>
+                        </div>
+                    </div>
+
+                    <div id="papers-list-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+                </section>

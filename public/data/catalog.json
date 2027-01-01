@@ -1,0 +1,155 @@
+{
+ "revision": 0,
+ "announcements": [
+  {
+   "id": "a1",
+   "title": "Grade 11 O/L Paper Class",
+   "body": "ඉරිදා උදෑසන 10.30ට 2024 O/L Past Paper සාකච්ඡාව පැවැත්වේ.",
+   "date": "Sunday 10:30 AM"
+  },
+  {
+   "id": "a2",
+   "title": "Grade 10 Logic Gates Lab",
+   "body": "සියලුම සිසුන් Practical Simulator හරහා Logic Gates පුහුණු වන්න.",
+   "date": "Sunday 8:30 AM"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "l1",
+   "grade": "Grade 10",
+   "unit": "Unit 01",
+   "title": "Information & Communication Technology",
+   "si": "තොරතුරු හා සන්නිවේදන තාක්ෂණය (Data vs Information)",
+   "summary": "දත්ත (Data) යනු සකස් නොකළ අමු කරුණු වන අතර තොරතුරු (Information) යනු සකස් කළ අර්ථවත් දත්ත වේ.",
+   "videoUrl": "https://www.youtube.com"
+  },
+  {
+   "id": "l2",
+   "grade": "Grade 10",
+   "unit": "Unit 02",
+   "title": "Computer Hardware & Architecture",
+   "si": "පරිගණක දෘඪාංග (CPU, RAM, ROM, Cache)",
+   "summary": "CPU හි ALU, CU සහ Registers මගින් දත්ත සැකසීම සිදු කරයි. RAM යනු නශ්‍ය (Volatile) මතකයකි.",
+   "videoUrl": "https://www.youtube.com"
+  },
+  {
+   "id": "l3",
+   "grade": "Grade 10",
+   "unit": "Unit 03",
+   "title": "Data Representation & Number Systems",
+   "si": "සංඛ්‍යා පද්ධති (Binary, Octal, Decimal, Hex)",
+   "summary": "පරිගණකය තුළ දත්ත 0 සහ 1 ලෙස නිරූපණය වේ. ASCII බිටු 7/8 ද Unicode බිටු 16/32 ද භාවිතා කරයි.",
+   "videoUrl": "https://www.youtube.com"
+  },
+  {
+   "id": "l4",
+   "grade": "Grade 10",
+   "unit": "Unit 04",
+   "title": "Digital Logic Gates & Truth Tables",
+   "si": "තර්ක ද්වාර (AND, OR, NOT, NAND, NOR, XOR)",
+   "summary": "මූලික තර්ක ද්වාර සහ සංයුක්ත තර්ක පරිපථ සඳහා සත්‍යතා වගු (Truth Tables) ගොඩනැගීම.",
+   "videoUrl": "https://www.youtube.com"
+  },
+  {
+   "id": "l5",
+   "grade": "Grade 11",
+   "unit": "Unit 10",
+   "title": "Programming (Python & Pascal)",
+   "si": "ක්‍රමලේඛනය (Variables, Selection, Repetition)",
+   "summary": "ගැලීම් සටහන් (Flowcharts), ව්‍යාජ කේත (Pseudocode) සහ Python/Pascal ක්‍රමලේඛ ලිවීම.",
+   "videoUrl": "https://www.youtube.com"
+  },
+  {
+   "id": "l6",
+   "grade": "Grade 11",
+   "unit": "Unit 14",
+   "title": "Web Designing with HTML & CSS",
+   "si": "HTML භාවිතයෙන් වෙබ් අඩවි නිර්මාණය",
+   "summary": "HTML Tags, Lists, Tables, Forms සහ CSS Styling භාවිතයෙන් වෙබ් පිටු සැකසීම.",
+   "videoUrl": "https://www.youtube.com"
+  },
+  {
+   "id": "l7",
+   "grade": "Grade 11",
+   "unit": "Unit 11",
+   "title": "System Development Life Cycle (SDLC)",
+   "si": "පද්ධති සංවර්ධන ජීවන චක්‍රය",
+   "summary": "හඳුනාගැනීම, විශ්ලේෂණය, සැලසුම් කිරීම, කේතනය, පරීක්ෂා කිරීම සහ නඩත්තුව.",
+   "videoUrl": "https://www.youtube.com"
+  },
+  {
+   "id": "l8",
+   "grade": "Grade 11",
+   "unit": "Unit 15",
+   "title": "ICT & Society (Cyber Security)",
+   "si": "තොරතුරු තාක්ෂණය සහ සමාජය",
+   "summary": "ප්‍රකාශන හිමිකම් (Copyright), Plagiarism, Phishing සහ සයිබර් ආරක්ෂාව.",
+   "videoUrl": "https://www.youtube.com"
+  }
+ ],
+ "recordings": [
+  {
+   "id": "r1",
+   "grade": "Grade 11",
+   "title": "2023 O/L ICT Past Paper Discussion — Part 01",
+   "date": "Dec 2026",
+   "url": "https://www.youtube.com"
+  },
+  {
+   "id": "r2",
+   "grade": "Grade 10",
+   "title": "Logic Gates & Boolean Algebra Complete Seminar",
+   "date": "Nov 2026",
+   "url": "https://www.youtube.com"
+  },
+  {
+   "id": "r3",
+   "grade": "Grade 11",
+   "title": "Python Programming for O/L Exam — Full Guide",
+   "date": "Nov 2026",
+   "url": "https://www.youtube.com"
+  }
+ ],
+ "papers": [
+  {
+   "id": "p1",
+   "grade": "Grade 11",
+   "category": "Past Paper",
+   "title": "G.C.E. O/L ICT 2023 (2024) Paper I",
+   "duration": "60 Mins",
+   "topic": "all",
+   "videoUrl": "https://www.youtube.com"
+  },
+  {
+   "id": "p2",
+   "grade": "Grade 11",
+   "category": "Model Paper",
+   "title": "Niroshan Sir Special O/L Target Paper 01",
+   "duration": "45 Mins",
+   "topic": "all",
+   "videoUrl": "https://www.youtube.com"
+  },
+  {
+   "id": "p3",
+   "grade": "Grade 10",
+   "category": "Term Paper",
+   "title": "Grade 10 3rd Term Revision Paper (Logic & Binary)",
+   "duration": "40 Mins",
+   "topic": "numbers",
+   "videoUrl": "https://www.youtube.com"
+  },
+  {
+   "id": "p4",
+   "grade": "Grade 11",
+   "category": "Chapter Test",
+   "title": "Python & Flowchart Mastery Exam",
+   "duration": "30 Mins",
+   "topic": "programming",
+   "videoUrl": "https://www.youtube.com"
+  }
+ ],
+ "zoomUrl": "https://zoom.us",
+ "posts": [],
+ "codeRequired": false
+}

@@ -1,0 +1,15 @@
+<section id="view-lessons" class="module-view hidden space-y-6">
+                    <div class="flex flex-wrap items-center justify-between gap-4">
+                        <div>
+                            <h1 class="text-2xl font-extrabold text-slate-900">My Lessons (Grade 10 & 11 ICT)</h1>
+                            <p class="text-xs sm:text-sm text-slate-500">පාඩම් අධ්‍යයනය කර සම්පූර්ණ කළ පාඩම් ලෙස සලකුණු කරන්න.</p>
+                        </div>
+                        <div class="flex gap-2">
+                            <button onclick="filterLessons('All')" class="lesson-filter-btn px-3.5 py-2 rounded-xl bg-[#0F172A] text-white text-xs font-bold">All Grades</button>
+                            <button onclick="filterLessons('Grade 10')" class="lesson-filter-btn px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-600 text-xs font-bold">Grade 10</button>
+                            <button onclick="filterLessons('Grade 11')" class="lesson-filter-btn px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-600 text-xs font-bold">Grade 11</button>
+                        </div>
+                    </div>
+
+                    <div id="lessons-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+                </section>

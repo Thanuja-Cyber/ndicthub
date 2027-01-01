@@ -1,0 +1,68 @@
+<div id="nd-pascal" class="ndp">
+  <div class="ndp-tools">
+    <div class="ndp-files">
+      <select id="pas-example" aria-label="Pascal examples"></select>
+      <input id="pas-file" type="file" accept=".pas,.pp,.txt,text/plain" hidden>
+      <button type="button" id="pas-open" title="Open a Pascal file">
+        <svg viewBox="0 0 24 24"><path d="M3 19V5a1 1 0 0 1 1-1h6l2 3h7a1 1 0 0 1 1 1v2M3 19l3-8h16l-3 8z"/></svg>Open .pas
+      </button>
+      <button type="button" id="pas-save" title="Download a .pas file (Ctrl+S)">
+        <svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Save .pas
+      </button>
+    </div>
+    <span class="ndp-note" data-si="ඔබේ code එක මේ browser එකේ ස්වයංක්‍රීයව සුරැකේ." data-en="Your draft is saved in this browser.">ඔබේ code එක මේ browser එකේ ස්වයංක්‍රීයව සුරැකේ.</span>
+  </div>
+  <div class="ndp-grid">
+    <div class="ndp-source">
+      <div class="ndp-heading">
+        <label for="pas-code"><svg viewBox="0 0 24 24"><path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></svg><span id="pas-name">Program.pas</span></label>
+        <span id="pas-cursor">Ln 1, Col 1</span>
+      </div>
+      <div class="ndp-editor">
+        <pre id="pas-lines" aria-hidden="true"></pre>
+        <div class="ndp-text">
+          <pre id="pas-highlight" aria-hidden="true"></pre>
+          <textarea id="pas-code" rows="15" autocomplete="off" spellcheck="false" autocorrect="off" autocapitalize="off" wrap="off" aria-label="Pascal source code" maxlength="100000"></textarea>
+        </div>
+      </div>
+    </div>
+    <div class="ndp-actions">
+      <button type="button" id="pas-check" title="Check syntax without running">
+        <svg viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></svg>Check
+      </button>
+      <button type="button" id="pas-run" title="Run Program (F9 or Ctrl+Enter)">
+        <svg viewBox="0 0 24 24"><path d="M6 4v16l14-8z" fill="currentColor"/></svg>Run Program<kbd>F9</kbd>
+      </button>
+      <button type="button" id="pas-stop" hidden>
+        <svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2" fill="currentColor"/></svg>Stop
+      </button>
+    </div>
+    <div class="ndp-terminal">
+      <div class="ndp-heading">
+        <h3><svg viewBox="0 0 24 24"><path d="m3 5 7 7-7 7m10-1h8"/></svg>Console</h3>
+        <span id="pas-status" role="status" data-state="idle">Ready</span>
+      </div>
+      <div class="ndp-screen">
+        <div id="pas-empty">
+          <b>Run Program</b>
+          <p data-si="කේතය ලියා Run Program ඔබන්න. ReadLn සඳහා ඉල්ලන අගය මෙතැන දී Enter ඔබන්න." data-en="Run your code. When ReadLn requests a value, type it here and press Enter.">කේතය ලියා Run Program ඔබන්න. ReadLn සඳහා ඉල්ලන අගය මෙතැන දී Enter ඔබන්න.</p>
+        </div>
+        <pre id="pas-output" tabindex="0" aria-label="Console output"></pre>
+        <div id="pas-message" role="alert" hidden></div>
+        <form id="pas-input-form" hidden>
+          <label for="pas-input" id="pas-prompt"></label>
+          <div>
+            <input id="pas-input" type="text" enterkeyhint="send" autocapitalize="off" autocomplete="off" spellcheck="false" maxlength="4096">
+            <button type="submit" id="pas-send">Enter <svg viewBox="0 0 24 24"><path d="M20 5v10H4m6-6-6 6 6 6"/></svg></button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+  <details class="ndp-guide">
+    <summary data-si="Charm Pascal භාවිත කරන හැටි" data-en="Using Charm Pascal">Charm Pascal භාවිත කරන හැටි</summary>
+    <p data-si="උදාහරණයක් තෝරන්න හෝ Open .pas මඟින් ගොනුවක් ගන්න. Check මඟින් වාක්‍ය රටාව පරීක්ෂා කරයි. Run Program හෝ F9 මඟින් ධාවනය කරන්න." data-en="Select an example or open a .pas file. Check tests syntax only. Click Run Program or press F9.">උදාහරණයක් තෝරන්න හෝ Open .pas මඟින් ගොනුවක් ගන්න. Check මඟින් වාක්‍ය රටාව පරීක්ෂා කරයි. Run Program හෝ F9 මඟින් ධාවනය කරන්න.</p>
+    <p data-si="ReadLn(a,b) සඳහා 15 25 ලෙස හෝ එකින් එක අගයන් දෙන්න. Average උදාහරණයට 73, 84 සහ 95 එකින් එක දුන් විට Mean = 84.00 ලැබේ." data-en="For ReadLn(a,b), enter 15 25 together or one value at a time. In Average, enter 73, 84 and 95 separately to get Mean = 84.00.">ReadLn(a,b) සඳහා 15 25 ලෙස හෝ එකින් එක අගයන් දෙන්න. Average උදාහරණයට 73, 84 සහ 95 එකින් එක දුන් විට Mean = 84.00 ලැබේ.</p>
+    <p data-si="පාසල් මට්ටමේ console වැඩසටහන් සඳහායි. අවසානයේ ඇති හිස් ReadLn හෝ ReadKey සඳහා යතුරක් එබීම අවශ්‍ය නැහැ. Graphics, file I/O හා බාහිර units මෙහි ක්‍රියා නොකරයි." data-en="For classroom console programs. A final ReadLn or ReadKey pause is skipped. Graphics, file I/O and external units are unsupported.">පාසල් මට්ටමේ console වැඩසටහන් සඳහායි. අවසානයේ ඇති හිස් ReadLn හෝ ReadKey සඳහා යතුරක් එබීම අවශ්‍ය නැහැ. Graphics, file I/O හා බාහිර units මෙහි ක්‍රියා නොකරයි.</p>
+  </details>
+</div>

@@ -1,0 +1,111 @@
+/* Scoped so that the lab works both inside the hub and in a plain HTML file. */
+.ndp {
+  --mono:"JetBrains Mono","DejaVu Sans Mono",Consolas,monospace;
+  --line:23px;
+  --size:13px;
+  --height:clamp(350px,49vh,560px);
+  color:#16243b; font:14px/1.5 Inter,"Noto Sans Sinhala",sans-serif;
+  container:pascal / inline-size;
+  min-width:0;
+}
+.ndp * {box-sizing:border-box}
+.ndp [hidden] {display:none!important}
+.ndp svg {width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.ndp pre,.ndp p,.ndp h3,.ndp form {margin:0}
+.ndp button,.ndp select,.ndp input {
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  font:600 13px/1.35 Inter,"Noto Sans Sinhala",sans-serif;letter-spacing:0;
+  background:#fff;color:#233753;border:1px solid #cbd7e6;
+  border-radius:10px;min-height:40px;padding:8px 13px;cursor:pointer;
+}
+.ndp button:hover,.ndp select:hover {border-color:#8fa5c0;background:#f5f8ff}
+.ndp button:focus-visible,.ndp select:focus-visible,.ndp input:focus-visible,.ndp summary:focus-visible {outline:3px solid #60a5fa;outline-offset:2px}
+.ndp button:disabled {cursor:default;opacity:.55}
+.ndp-tools,.ndp-files,.ndp-heading,.ndp-actions,.ndp-heading label,.ndp-heading h3 {display:flex;align-items:center}
+.ndp-tools {gap:8px 16px;flex-wrap:wrap;justify-content:space-between;margin-bottom:15px}
+.ndp-files {gap:8px;flex-wrap:wrap;min-width:0}
+.ndp select {font-weight:700;min-width:0;max-width:100%;color:#1e40af}
+.ndp-note {color:#51637d;font-size:11px;line-height:1.7}
+.ndp-grid {display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);grid-template-areas:'source terminal' 'actions terminal';gap:12px 16px}
+.ndp-source,.ndp-terminal {display:flex;flex-direction:column;border-radius:15px;min-width:0;overflow:hidden;color:#deebff;background:#0c172a;box-shadow:0 5px 14px -10px #18315466}
+.ndp-source {grid-area:source}
+.ndp-source:focus-within {box-shadow:0 0 0 2px #60a5fa}
+.ndp-terminal {grid-area:terminal;background:#081221}
+.ndp-heading {font:500 11px/1.3 var(--mono);background:#17263e;color:#9db1ce;justify-content:space-between;gap:8px;padding:0 15px;min-height:45px;border-bottom:1px solid #2b3a52}
+.ndp-heading label,.ndp-heading h3 {font:600 13px/1.3 Inter,sans-serif;color:#f1f5ff;min-width:0;gap:8px}
+.ndp-heading svg {color:#70cfff}
+.ndp-heading label span {white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ndp-heading :is(#pas-cursor,#py-cursor) {flex:none}
+.ndp :is(#pas-status,#py-status) {font:600 12px/1.4 Inter,sans-serif;color:#c6d7ee;display:flex;align-items:center;gap:7px}
+.ndp :is(#pas-status,#py-status):before {content:'';width:7px;height:7px;border-radius:100%;background:currentColor}
+.ndp :is(#pas-status,#py-status)[data-state=ok] {color:#67ecc1}
+.ndp :is(#pas-status,#py-status)[data-state=error] {color:#fca5a5}
+.ndp :is(#pas-status,#py-status)[data-state=waiting] {color:#facc68}
+.ndp :is(#pas-status,#py-status)[data-state=busy] {color:#77cfff}
+.ndp-editor {display:flex;min-width:0;height:var(--height)}
+.ndp-text {position:relative;flex:1;min-width:0}
+.ndp :is(#pas-lines,#py-lines),.ndp :is(#pas-code,#py-code),.ndp :is(#pas-highlight,#py-highlight),.ndp :is(#pas-output,#py-output) {
+  font:400 var(--size)/var(--line) var(--mono);letter-spacing:0;font-variant-ligatures:none;
+  white-space:pre;padding:14px;margin:0;tab-size:2;word-spacing:normal;border:0;text-align:left;
+}
+.ndp :is(#pas-lines,#py-lines) {user-select:none;width:4.4em;flex:none;overflow:hidden;color:#8194b0;background:#101e34;border-right:1px solid #22314b;text-align:right;padding:14px 10px 32px 0}
+.ndp :is(#pas-lines,#py-lines) b {display:inline-block;border-radius:4px;background:#ba354c;color:white;width:100%;padding-right:3px}
+.ndp :is(#pas-code,#py-code),.ndp :is(#pas-highlight,#py-highlight) {position:absolute;inset:0;width:100%;height:100%;border-radius:0}
+.ndp :is(#pas-code,#py-code) {resize:none;background:transparent;color:#e3edff;caret-color:white;outline:none;overflow:auto;overscroll-behavior:contain;-webkit-text-size-adjust:100%}
+.ndp :is(#pas-code,#py-code)::selection {background:#3567ad88;color:#fff}
+.ndp :is(#pas-highlight,#py-highlight) {overflow:hidden;color:#e3edff;pointer-events:none}
+.ndp :is(#pas-code,#py-code).pas-painted {color:transparent;-webkit-text-fill-color:transparent}
+.ndp :is(#pas-highlight,#py-highlight) .kw {color:#c3a7ff}
+.ndp :is(#pas-highlight,#py-highlight) .call {color:#6bd5ff}
+.ndp :is(#pas-highlight,#py-highlight) .str {color:#9ce5ae}
+.ndp :is(#pas-highlight,#py-highlight) .num {color:#ffcd84}
+.ndp :is(#pas-highlight,#py-highlight) .comment {color:#8ea6c6}
+.ndp-actions {grid-area:actions;gap:10px;justify-content:flex-end}
+.ndp-actions button {min-height:43px;min-width:106px}
+.ndp :is(#pas-run,#py-run) {border-color:#1757db;background:#205de1;color:white;font-weight:700;padding-inline:19px}
+.ndp :is(#pas-run,#py-run):hover {background:#1747bc}
+.ndp kbd {border:1px solid #98b9ff90;border-radius:4px;padding:2px 4px;font:500 11px/1 var(--mono);color:#fff}
+.ndp :is(#pas-stop,#py-stop) {color:#b4233c;background:#fff1f2;border-color:#f8b4be}
+.ndp-screen {display:flex;flex-direction:column;flex:1;min-height:0;height:calc(var(--height) + 55px);max-height:calc(var(--height) + 55px);padding:16px;gap:10px}
+.ndp :is(#pas-output,#py-output) {flex:1;min-height:36px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;padding:0;color:#b5f6db}
+.ndp :is(#pas-empty,#py-empty) {color:#a8bad6;font-size:13px;line-height:1.85;max-width:40ch}
+.ndp :is(#pas-empty,#py-empty) b {color:#dae7ff;font:600 14px/1.4 var(--mono);display:block;margin:3px 0 8px}
+.ndp :is(#pas-empty,#py-empty) b:before {content:'› ';color:#57dab1}
+.ndp :is(#pas-input-form,#py-input-form) {border-top:1px solid #293b54;padding-top:12px}
+.ndp :is(#pas-prompt,#py-prompt) {display:block;margin:0 0 9px;font-weight:600;color:#ffda84;font-size:13px;overflow-wrap:anywhere;max-height:72px;overflow:auto}
+.ndp :is(#pas-input-form,#py-input-form) div {display:flex;gap:9px}
+.ndp :is(#pas-input,#py-input) {min-width:0;width:0;flex:1;font:400 16px/1.35 var(--mono);color:white;background:#162945;border-color:#446086;cursor:text;min-height:43px}
+.ndp :is(#pas-send,#py-send) {background:#70e5c3;color:#092338;border:none}
+.ndp :is(#pas-message,#py-message) {white-space:pre-wrap;overflow-wrap:anywhere;max-height:135px;overflow:auto;border-radius:8px;background:#401f30;padding:12px;color:#ffc4cd;font-size:13px;line-height:1.65}
+.ndp :is(#pas-message,#py-message) button {display:block;min-height:32px;margin-top:7px;color:white;border:1px solid #d88198;background:transparent;font-size:12px;padding:5px 9px}
+.ndp-guide {color:#51647d;margin-top:18px;font-size:12px;line-height:1.85}
+.ndp-guide summary {cursor:pointer;color:#204590;font-weight:700;width:fit-content}
+.ndp-guide p {margin-top:8px}
+@container pascal (max-width:760px) {
+  .ndp-grid {grid-template-columns:minmax(0,1fr);grid-template-areas:'source' 'actions' 'terminal'}
+  .ndp-editor {height:clamp(265px,44vh,420px)}
+  .ndp-screen {height:245px;flex:none}
+  .ndp-actions button {flex:1}
+  .ndp-actions :is(#pas-run,#py-run) {flex:1.3}
+  .ndp-actions kbd {display:none}
+  .ndp :is(#pas-lines,#py-lines) {width:3.4em;padding-right:7px}
+  .ndp :is(#pas-code,#py-code),.ndp :is(#pas-highlight,#py-highlight) {padding-inline:10px}
+  .ndp-note {display:none}
+}
+@container pascal (max-width:510px) {
+  .ndp-files {width:100%}
+  .ndp-files select {flex-basis:100%}
+  .ndp-files button {flex:1}
+  .ndp-actions button,.ndp-actions :is(#pas-run,#py-run) {min-width:0;padding-inline:5px}
+  .ndp .ndp-heading {padding:0 11px}
+  .ndp :is(#pas-lines,#py-lines),.ndp :is(#pas-code,#py-code),.ndp :is(#pas-highlight,#py-highlight) {--size:12px;--line:22px}
+  .ndp-screen {padding:12px}
+}
+@media(max-width:760px) {
+  :is(#coding-algo-panel,#coding-pascal-panel) {padding:12px}
+  .ndp-grid {grid-template-areas:'source' 'actions' 'terminal';grid-template-columns:minmax(0,1fr)}
+}
+@media(forced-colors:active) {
+  .ndp :is(#pas-code,#py-code).pas-painted {color:CanvasText;-webkit-text-fill-color:CanvasText}
+  .ndp :is(#pas-highlight,#py-highlight) {visibility:hidden}
+}
