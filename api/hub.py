@@ -13,12 +13,41 @@ from http import HTTPStatus
 from http.cookies import SimpleCookie
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit, urlencode
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parent.parent
 CLOUD = bool(os.getenv('VERCEL'))
-URL = os.getenv('UPSTASH_REDIS_REST_URL', '').rstrip('/')
-TOKEN = os.getenv('UPSTASH_REDIS_REST_TOKEN', '')
+def redis_settings():
+    # Accept direct Upstash and Vercel Marketplace connections as complete pairs.
+    # Never send the token of one database to the URL of a different database.
+    problem = ''
+    for prefix in ('UPSTASH_REDIS_REST', 'KV_REST_API', 'STORAGE_KV_REST_API'):
+        url = os.getenv(prefix + '_URL', '').strip().rstrip('/')
+        token = os.getenv(prefix + '_TOKEN', '').strip()
+        if not url and not token:
+            continue
+        if not url:
+            problem = problem or f'Missing {prefix}_URL. Connect Upstash Redis and redeploy.'
+            continue
+        try:
+            endpoint = urlsplit(url)
+            valid = (endpoint.scheme == 'https' and endpoint.hostname and not endpoint.username
+                     and not endpoint.password and not endpoint.query and not endpoint.fragment
+                     and not any(c.isspace() for c in url))
+        except ValueError:
+            valid = False
+        if not valid:
+            problem = problem or f'Use the HTTPS REST endpoint for {prefix}_URL and redeploy.'
+            continue
+        if not token:
+            problem = problem or f'Missing {prefix}_TOKEN. Use the read/write REST token and redeploy.'
+            continue
+        return url, token, ''
+    return '', '', problem
+
+
+URL, TOKEN, REDIS_CONFIG_ERROR = redis_settings()
 PREFIX = os.getenv('ND_NAMESPACE', 'ndict') + ':'
 DB = os.getenv('ND_DB', str(ROOT / 'nd-hub.sqlite3'))
 PASSWORD = os.getenv('ND_ADMIN_PASSWORD', '')
@@ -40,19 +69,31 @@ class Error(Exception):
         self.code = code
 
 def redis(*command):
-    if not URL.startswith('https://') or not TOKEN:
-        raise Error('Configure Upstash REST credentials on the server.', 503)
-    req = Request(URL, encode(command).encode(), {'Authorization': 'Bearer ' + TOKEN, 'Content-Type': 'application/json'})
-    with urlopen(req, timeout=7) as resp:
-        result = json.load(resp)
-    if 'error' in result:
-        raise Error('Data service is unavailable.', 503)
+    if REDIS_CONFIG_ERROR:
+        raise Error(REDIS_CONFIG_ERROR, 503)
+    if not URL or not TOKEN:
+        raise Error('Connect Upstash Redis to this Vercel project for the current environment, then redeploy.', 503)
+    req = Request(URL, encode([str(v) for v in command]).encode(),
+                  {'Authorization': 'Bearer ' + TOKEN, 'Content-Type': 'application/json'})
+    try:
+        with urlopen(req, timeout=7) as resp:
+            result = json.load(resp)
+    except HTTPError as exc:
+        if exc.code in (401, 403):
+            raise Error('Upstash denied access. Check the REST URL and read/write token, then redeploy.', 503) from None
+        if exc.code == 429:
+            raise Error('Upstash request limit reached. Please try again later.', 503) from None
+        raise Error('Upstash request failed. Check the Redis connection.', 503) from None
+    except (OSError, ValueError):
+        raise Error('Could not reach Upstash Redis. Check the HTTPS REST endpoint.', 503) from None
+    if 'error' in result or 'result' not in result:
+        raise Error('Redis command failed. Check that your REST token allows writes and EVAL.', 503)
     return result['result']
 
 def storage(key, value=None, ttl=0, expected=None, delete=False, count=False):
     """Atomic revision check. Each group has its own revision."""
     key = PREFIX + key
-    if CLOUD or URL:
+    if CLOUD or URL or REDIS_CONFIG_ERROR:
         if delete:
             return redis('DEL', key)
         if count:
